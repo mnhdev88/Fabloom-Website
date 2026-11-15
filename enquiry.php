@@ -112,6 +112,13 @@ require_once __DIR__ . '/includes/header.php';
                     <label class="form-label" for="l-type">Linen Type <span class="required">*</span></label>
                     <select id="l-type" name="linen_type" class="form-control" required>
                       <option value="" disabled selected>Select linen type</option>
+                      <option>Pure Linen – 60 Lea</option>
+                      <option>Pure Linen – 80 Lea</option>
+                      <option>Linen Cotton (60:40)</option>
+                      <option>Hand Woven Linen</option>
+                      <option>Home Furnishing Linen</option>
+                      <option>Hand Woven Linen Saree</option>
+                      <option>Hand Woven Linen Dupatta</option>
                       <option>Natural / Undyed Linen</option>
                       <option>Bleached Linen</option>
                       <option>Dyed Linen (Solid)</option>
@@ -119,7 +126,6 @@ require_once __DIR__ . '/includes/header.php';
                       <option>Block Printed Linen</option>
                       <option>Digital Printed Linen</option>
                       <option>Hand Brush Linen</option>
-                      <option>Cotton-Linen Blend</option>
                       <option>Not Sure / Need Guidance</option>
                     </select>
                     <span class="form-error" id="err-l-type">Please select linen type.</span>
@@ -243,11 +249,27 @@ require_once __DIR__ . '/includes/header.php';
                     <label class="form-label" for="s-type">Silk Type <span class="required">*</span></label>
                     <select id="s-type" name="silk_type" class="form-control" required>
                       <option value="" disabled selected>Select silk type</option>
+                      <option>Desi Tussar Silk Fabric</option>
+                      <option>Munga Silk Fabric</option>
+                      <option>Ghicha Silk Fabric</option>
+                      <option>Matka Silk Fabric</option>
+                      <option>Eri Silk Cotton Fabric</option>
+                      <option>Tussar Silk Cotton Fabric</option>
+                      <option>Desi Tussar Silk Saree</option>
+                      <option>Munga Silk Saree</option>
+                      <option>Tussar / Munga Silk Dupatta</option>
+                      <option>Pure Chanderi Fabric</option>
+                      <option>Pure Mul Chanderi Fabric</option>
+                      <option>Mul Chanderi Saree / Suit</option>
+                      <option>Pure Kota Doria Fabric</option>
+                      <option>Pure Kota Silk Fabric</option>
+                      <option>Kota Doria Saree / Suit</option>
+                      <option>Banarasi Munga Silk Fabric</option>
+                      <option>Banarasi Chanderi Fabric</option>
+                      <option>Pure Katan Silk Saree</option>
                       <option>Pure Bhagalpur Silk</option>
-                      <option>Katan Silk</option>
                       <option>Georgette Silk</option>
                       <option>Dupion Silk</option>
-                      <option>Tussar Silk</option>
                       <option>Silk-Linen Blend</option>
                       <option>Not Sure / Need Guidance</option>
                     </select>

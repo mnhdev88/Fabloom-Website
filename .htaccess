@@ -56,8 +56,10 @@ RewriteRule ^ /product/%2? [R=301,L]
 # category view were in sitemap.xml and are likely indexed, so they redirect to
 # the catalogue rather than starting to 404. These run before rule 3c, which
 # would otherwise hand the slugs to product.php and render the 404 page.
-RewriteRule ^product/hand-crafted-silk-saree-zari/?$   /products [R=301,L]
-RewriteRule ^product/hand-crafted-saree-embroidered/?$ /products [R=301,L]
+# Updated 2026-11-15: sarees are back as collection pages, so the two old
+# saree URLs now land on the matching collection instead of the catalogue.
+RewriteRule ^product/hand-crafted-silk-saree-zari/?$   /bhagalpur-silk [R=301,L]
+RewriteRule ^product/hand-crafted-saree-embroidered/?$ /linen/linen-sarees [R=301,L]
 RewriteCond %{QUERY_STRING} (^|&)cat=saree(&|$) [NC]
 RewriteRule ^products/?$ /products? [R=301,L]
 
@@ -68,6 +70,18 @@ RewriteRule ^ /%1 [R=301,L,QSA]
 
 # 3b. /blog/<slug> -> blog-post.php?slug=<slug>
 RewriteRule ^blog/([A-Za-z0-9-]+)/?$ /blog-post.php?slug=$1 [L,QSA]
+
+# 3d. Collection pages (Linen, Bhagalpur Silk, Chanderi, Kota Doria, Banarasi),
+# served by collection.php from includes/catalogue.php. The old
+# /products?cat=linen and ?cat=silk views (and the product-type categories) 301
+# here from products.php itself, so the list of page slugs lives in one place.
+# A new hub needs its key added to both lines.
+RewriteRule ^(linen|bhagalpur-silk|chanderi|kota-doria|banarasi)/?$ /collection.php?hub=$1 [L,QSA]
+RewriteRule ^(linen|bhagalpur-silk|chanderi|kota-doria|banarasi)/([a-z0-9-]+)/?$ /collection.php?hub=$1&sub=$2 [L,QSA]
+
+# 3e. Process pages (Services menu), served by process.php. The slugs match
+# catalogue_services() in includes/catalogue.php.
+RewriteRule ^(hand-shibori-tie-dye|fabric-dyeing|chikankari|enzyme-wash|hand-work)/?$ /process.php?slug=$1 [L,QSA]
 
 # 3c. /product/<slug> -> product.php?slug=<slug>
 RewriteRule ^product/([A-Za-z0-9._-]+)/?$ /product.php?slug=$1 [L,QSA]

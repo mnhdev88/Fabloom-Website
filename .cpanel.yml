@@ -39,6 +39,8 @@ deployment:
     - /bin/cp $SRC/about.php               $DEPLOYPATH/
     - /bin/cp $SRC/products.php            $DEPLOYPATH/
     - /bin/cp $SRC/product.php             $DEPLOYPATH/
+    - /bin/cp $SRC/collection.php          $DEPLOYPATH/
+    - /bin/cp $SRC/process.php             $DEPLOYPATH/
     - /bin/cp $SRC/infrastructure.php      $DEPLOYPATH/
     - /bin/cp $SRC/block-printing.php      $DEPLOYPATH/
     - /bin/cp $SRC/digital-printing.php    $DEPLOYPATH/

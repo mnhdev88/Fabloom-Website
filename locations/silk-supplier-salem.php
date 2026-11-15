@@ -168,8 +168,8 @@ require_once __DIR__ . '/../includes/header.php';
 
         <p style="margin-top:1.5rem;font-size:0.9rem;color:var(--clr-text-muted);">
           Fabric range:
-          <a href="../products?cat=silk">Pure silk</a> &middot;
-          <a href="../products?cat=linen">Pure linen</a> &middot;
+          <a href="../bhagalpur-silk">Pure silk</a> &middot;
+          <a href="../linen">Pure linen</a> &middot;
           <a href="../products?cat=block-print">Block print</a> &middot;
           <a href="../products?cat=digital-print">Digital print</a> &middot;
           <a href="../products?cat=hand-brush">Hand brush work</a>

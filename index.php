@@ -307,23 +307,23 @@ require_once __DIR__ . '/includes/header.php';
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3h18v5H3zM3 8h18v13H3z"/><line x1="12" y1="8" x2="12" y2="21"/></svg>
             </div>
             <h3>Pure Linen Fabric</h3>
-            <p>Breathable, durable, and naturally lustrous — our linen collection is woven from the finest quality flax fibres sourced ethically.</p>
-            <div class="service-card__arrow">
+            <p>Pure linen in 60 and 80 lea, 60:40 linen cotton, hand woven and furnishing linen, plus hand woven linen sarees and dupattas.</p>
+            <a href="<?= h(hub_url('linen')) ?>" class="service-card__arrow">
               Explore Linen
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </div>
+            </a>
           </article>
 
           <article class="service-card reveal">
             <div class="service-card__icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
             </div>
-            <h3>Pure Silk Fabric</h3>
-            <p>The legacy of Bhagalpur silk — naturally produced, richly textured, and available in an exquisite range of weaves and finishes.</p>
-            <div class="service-card__arrow">
+            <h3>Bhagalpur Silk</h3>
+            <p>Hand woven desi tussar, ghicha, matka and eri silk cotton fabric, and tussar silk sarees and dupattas, from India's Silk City.</p>
+            <a href="<?= h(hub_url('bhagalpur-silk')) ?>" class="service-card__arrow">
               Explore Silk
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </div>
+            </a>
           </article>
 
           <article class="service-card reveal">
@@ -367,11 +367,11 @@ require_once __DIR__ . '/includes/header.php';
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
             </div>
             <h3>Dyeing &amp; Finishing</h3>
-            <p>Expert dyeing and surface finishing processes that enhance colour fastness, drape, and hand-feel — making your fabric truly exceptional.</p>
-            <div class="service-card__arrow">
+            <p>Cold water dyeing with dyes chosen from azo-free ranges, hand shibori, enzyme washing and chikan work, all done in house.</p>
+            <a href="<?= h(service_url('fabric-dyeing')) ?>" class="service-card__arrow">
               Learn More
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </div>
+            </a>
           </article>
         </div>
       </div>

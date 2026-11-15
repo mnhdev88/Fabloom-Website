@@ -1384,6 +1384,20 @@ textarea.form-control {
 
 .filter-cat-link--active::before { background: var(--clr-red); transform: scale(1.4); }
 
+/* Product types nested under the Linen and Bhagalpur Silk collections */
+.filter-subcat-list {
+  list-style: none;
+  margin: 0 0 var(--sp-2);
+  padding: 0 0 0 var(--sp-4);
+  border-left: 1px solid var(--clr-border);
+  margin-left: var(--sp-4);
+}
+.filter-cat-link--sub {
+  min-height: 36px;
+  font-size: var(--text-xs);
+}
+.filter-cat-link--sub::before { width: 4px; height: 4px; }
+
 .filter-label {
   display: block;
   font-size: var(--text-xs);

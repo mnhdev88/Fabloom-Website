@@ -29,6 +29,9 @@
             <li><a href="<?= SITE_URL ?>/block-printing">Block Printing</a></li>
             <li><a href="<?= SITE_URL ?>/digital-printing">Digital Printing</a></li>
             <li><a href="<?= SITE_URL ?>/custom-block-design">Custom Block Design</a></li>
+            <li><a href="<?= h(service_url('fabric-dyeing')) ?>">Fabric Dyeing</a></li>
+            <li><a href="<?= h(service_url('hand-shibori-tie-dye')) ?>">Shibori &amp; Tie-Dye</a></li>
+            <li><a href="<?= h(service_url('chikankari')) ?>">Chikan Work</a></li>
             <li><a href="<?= SITE_URL ?>/infrastructure">Infrastructure</a></li>
             <li><a href="<?= SITE_URL ?>/blog">Blog</a></li>
             <li><a href="<?= SITE_URL ?>/contact">Contact</a></li>
@@ -40,8 +43,13 @@
         <div class="footer-col">
           <h3>Our Products</h3>
           <ul>
-            <li><a href="<?= SITE_URL ?>/products?cat=linen">Pure Linen Fabric</a></li>
-            <li><a href="<?= SITE_URL ?>/products?cat=silk">Pure Silk Fabric</a></li>
+            <li><a href="<?= h(hub_url('linen')) ?>">Linen Fabrics</a></li>
+            <li><a href="<?= h(hub_url('bhagalpur-silk')) ?>">Bhagalpur Silk Fabrics</a></li>
+            <li><a href="<?= h(hub_url('chanderi')) ?>">Chanderi Fabric</a></li>
+            <li><a href="<?= h(hub_url('kota-doria')) ?>">Kota Doria Fabric</a></li>
+            <li><a href="<?= h(hub_url('banarasi')) ?>">Banarasi &amp; Katan Silk</a></li>
+            <li><a href="<?= h(collection_url('tussar-silk-sarees')) ?>">Tussar Silk Sarees</a></li>
+            <li><a href="<?= h(collection_url('linen-sarees')) ?>">Linen Sarees</a></li>
             <li><a href="<?= SITE_URL ?>/products?cat=block-print">Block Print Fabric</a></li>
             <li><a href="<?= SITE_URL ?>/products?cat=digital-print">Digital Print Fabric</a></li>
             <li><a href="<?= SITE_URL ?>/products?cat=hand-brush">Hand Brush Work</a></li>

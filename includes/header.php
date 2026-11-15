@@ -146,16 +146,57 @@ $page_schema   = $page_schema   ?? '';
       <nav class="nav-menu" role="navigation" aria-label="Main navigation">
         <div class="nav-item"><a href="<?= SITE_URL ?>/" class="nav-link <?= basename($_SERVER['PHP_SELF']) === 'index.php' ? 'active' : '' ?>">Home</a></div>
         <div class="nav-item"><a href="<?= SITE_URL ?>/about" class="nav-link <?= basename($_SERVER['PHP_SELF']) === 'about.php' ? 'active' : '' ?>">About</a></div>
-        <div class="nav-item"><a href="<?= SITE_URL ?>/products" class="nav-link <?= basename($_SERVER['PHP_SELF']) === 'products.php' ? 'active' : '' ?>">Products</a></div>
+        <div class="nav-item nav-item--mega">
+          <a href="<?= SITE_URL ?>/products" class="nav-link <?= in_array(basename($_SERVER['PHP_SELF']), ['products.php', 'product.php', 'collection.php'], true) ? 'active' : '' ?>" aria-haspopup="true">
+            Products
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <!-- Columns come from includes/catalogue.php, so a new collection
+               page appears here as soon as it is set live. -->
+          <div class="nav-dropdown nav-dropdown--mega" role="menu">
+            <?php
+            // One block per collection (hub link + its fabric pages), grouped
+            // into columns; every saree, suit and dupatta page in the last.
+            $_mega_cols = [['linen', 'chanderi'], ['bhagalpur-silk'], ['kota-doria', 'banarasi']];
+            $_hubs      = catalogue_hubs();
+            foreach ($_mega_cols as $_ci => $_col): ?>
+              <div class="nav-mega__col">
+                <?php foreach ($_col as $_bi => $_hk): ?>
+                  <a href="<?= h(hub_url($_hk)) ?>" class="nav-mega__head<?= $_bi > 0 ? ' nav-mega__head--spaced' : '' ?>" role="menuitem"><?= h($_hubs[$_hk]['name']) ?></a>
+                  <?php foreach (catalogue_live_pages($_hk, 'fabric') as $_ns => $_np): ?>
+                    <a href="<?= h(collection_url($_ns)) ?>" role="menuitem"><?= h($_np['name']) ?></a>
+                  <?php endforeach; ?>
+                <?php endforeach; ?>
+                <?php if ($_ci === 2): ?>
+                  <span class="nav-mega__head nav-mega__head--spaced">Printed Fabrics</span>
+                  <a href="<?= SITE_URL ?>/products?cat=block-print" role="menuitem">Block Print</a>
+                  <a href="<?= SITE_URL ?>/products?cat=digital-print" role="menuitem">Digital Print</a>
+                  <a href="<?= SITE_URL ?>/products?cat=hand-brush" role="menuitem">Hand Brush Work</a>
+                <?php endif; ?>
+              </div>
+            <?php endforeach; ?>
+            <div class="nav-mega__col">
+              <span class="nav-mega__head">Sarees, Suits &amp; Dupattas</span>
+              <?php foreach (catalogue_live_pages(null, 'wear') as $_ns => $_np): ?>
+                <a href="<?= h(collection_url($_ns)) ?>" role="menuitem"><?= h($_np['name']) ?></a>
+              <?php endforeach; ?>
+            </div>
+          </div>
+        </div>
         <div class="nav-item">
-          <a href="<?= SITE_URL ?>/custom-block-design" class="nav-link <?= in_array(basename($_SERVER['PHP_SELF']), ['block-printing.php', 'digital-printing.php', 'custom-block-design.php'], true) ? 'active' : '' ?>" aria-haspopup="true">
+          <a href="<?= SITE_URL ?>/custom-block-design" class="nav-link <?= in_array(basename($_SERVER['PHP_SELF']), ['block-printing.php', 'digital-printing.php', 'custom-block-design.php', 'process.php'], true) ? 'active' : '' ?>" aria-haspopup="true">
             Services
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
-          <div class="nav-dropdown" role="menu">
+          <div class="nav-dropdown nav-dropdown--wide" role="menu">
+            <span class="nav-mega__head">Printing</span>
             <a href="<?= SITE_URL ?>/block-printing" role="menuitem">Block Printing</a>
             <a href="<?= SITE_URL ?>/digital-printing" role="menuitem">Digital Printing</a>
             <a href="<?= SITE_URL ?>/custom-block-design" role="menuitem">Custom Block Design</a>
+            <span class="nav-mega__head nav-mega__head--spaced">Dyeing, Finishing &amp; Embroidery</span>
+            <?php foreach (catalogue_live_services() as $_ss => $_sv): ?>
+              <a href="<?= h(service_url($_ss)) ?>" role="menuitem"><?= h($_sv['name']) ?></a>
+            <?php endforeach; ?>
           </div>
         </div>
         <div class="nav-item"><a href="<?= SITE_URL ?>/infrastructure" class="nav-link <?= basename($_SERVER['PHP_SELF']) === 'infrastructure.php' ? 'active' : '' ?>">Infrastructure</a></div>
@@ -215,11 +256,21 @@ $page_schema   = $page_schema   ?? '';
       <a href="<?= SITE_URL ?>/">Home</a>
       <a href="<?= SITE_URL ?>/about">About Us</a>
       <a href="<?= SITE_URL ?>/products">Products</a>
+      <div class="mobile-nav-sub">
+        <a href="<?= h(hub_url('linen')) ?>">Linen Fabrics</a>
+        <a href="<?= h(hub_url('bhagalpur-silk')) ?>">Bhagalpur Silk</a>
+        <a href="<?= h(hub_url('chanderi')) ?>">Chanderi</a>
+        <a href="<?= h(hub_url('kota-doria')) ?>">Kota Doria</a>
+        <a href="<?= h(hub_url('banarasi')) ?>">Banarasi</a>
+      </div>
       <a href="<?= SITE_URL ?>/custom-block-design">Services</a>
       <div class="mobile-nav-sub">
         <a href="<?= SITE_URL ?>/block-printing">Block Printing</a>
         <a href="<?= SITE_URL ?>/digital-printing">Digital Printing</a>
         <a href="<?= SITE_URL ?>/custom-block-design">Custom Block Design</a>
+        <?php foreach (catalogue_live_services() as $_ss => $_sv): ?>
+          <a href="<?= h(service_url($_ss)) ?>"><?= h($_sv['name']) ?></a>
+        <?php endforeach; ?>
       </div>
       <a href="<?= SITE_URL ?>/infrastructure">Infrastructure</a>
       <a href="<?= SITE_URL ?>/blog">Blog</a>

@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/../config/database.php';
+require_once __DIR__ . '/catalogue.php';
 
 // ── Session ───────────────────────────────────────────────────
 if (session_status() === PHP_SESSION_NONE) {
@@ -218,6 +219,8 @@ function product_is_metre(array $p): bool {
     $slug = strtolower((string)($p['cat_slug'] ?? $p['category_slug'] ?? ''));
     $name = strtolower((string)($p['cat_name'] ?? ''));
     if ($slug === 'saree' || $name === 'saree') return false;
+    // Sarees and dupattas in the Linen and Bhagalpur Silk collections
+    if (in_array($slug, catalogue_piece_slugs(), true)) return false;
     // seeded sarees carry '–' for width because a width is meaningless there
     if (isset($p['width_inches']) && in_array(trim((string)$p['width_inches']), ['–', '-', ''], true)) {
         return false;
@@ -225,7 +228,7 @@ function product_is_metre(array $p): bool {
     return true;
 }
 
-/** Short unit label: 'm' for fabric, 'piece' for sarees. */
+/** Short unit label: 'm' for fabric, 'piece' for sarees and dupattas. */
 function product_unit(array $p): string {
     return product_is_metre($p) ? 'm' : 'piece';
 }

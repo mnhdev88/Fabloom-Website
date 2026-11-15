@@ -166,12 +166,11 @@ $crumbs = [
     ['name' => 'Home',     'item' => SITE_URL . '/'],
     ['name' => 'Products', 'item' => SITE_URL . '/products'],
 ];
-if (!empty($product['category_name'])) {
-    $crumbs[] = [
-        'name' => $product['category_name'],
-        'item' => SITE_URL . '/products?cat=' . rawurlencode((string)$product['category_slug']),
-    ];
-}
+// Linen and silk products sit under their collection: Products / Bhagalpur
+// Silk / Desi Tussar Silk Fabric / <product>. Print categories keep one level.
+$cat_crumbs = category_crumbs((string)($product['category_slug'] ?? ''), (string)($product['category_name'] ?? ''));
+$cat_href   = category_url((string)($product['category_slug'] ?? ''));
+$crumbs     = array_merge($crumbs, $cat_crumbs);
 $crumbs[] = ['name' => $product['name'], 'item' => $canonical];
 
 $schema_crumbs = [
@@ -220,14 +219,12 @@ require_once __DIR__ . '/includes/header.php';
         <li class="breadcrumb__item"><a href="<?= SITE_URL ?>/">Home</a></li>
         <li class="breadcrumb__sep" aria-hidden="true">/</li>
         <li class="breadcrumb__item"><a href="<?= SITE_URL ?>/products">Products</a></li>
-        <?php if (!empty($product['category_name'])): ?>
+        <?php foreach ($cat_crumbs as $_cc): ?>
           <li class="breadcrumb__sep" aria-hidden="true">/</li>
           <li class="breadcrumb__item">
-            <a href="<?= SITE_URL ?>/products?cat=<?= h($product['category_slug']) ?>">
-              <?= h($product['category_name']) ?>
-            </a>
+            <a href="<?= h($_cc['item']) ?>"><?= h($_cc['name']) ?></a>
           </li>
-        <?php endif; ?>
+        <?php endforeach; ?>
         <li class="breadcrumb__sep" aria-hidden="true">/</li>
         <li class="breadcrumb__item breadcrumb__item--active" aria-current="page"><?= h($product['name']) ?></li>
       </ol>
@@ -297,7 +294,7 @@ require_once __DIR__ . '/includes/header.php';
 
         <!-- Category badge -->
         <?php if (!empty($product['category_name'])): ?>
-          <a href="<?= SITE_URL ?>/products?cat=<?= h($product['category_slug']) ?>"
+          <a href="<?= h($cat_href) ?>"
              class="product-info__category-badge">
             <?= h($product['category_name']) ?>
           </a>
@@ -503,7 +500,7 @@ require_once __DIR__ . '/includes/header.php';
               <tr>
                 <th scope="row">Category</th>
                 <td>
-                  <a href="<?= SITE_URL ?>/products?cat=<?= h($product['category_slug']) ?>">
+                  <a href="<?= h($cat_href) ?>">
                     <?= h($product['category_name']) ?>
                   </a>
                 </td>
@@ -644,7 +641,7 @@ require_once __DIR__ . '/includes/header.php';
     </ul>
 
     <div class="related-section__cta">
-      <a href="<?= SITE_URL ?>/products<?= !empty($product['category_slug']) ? '?cat=' . h($product['category_slug']) : '' ?>"
+      <a href="<?= h($cat_href) ?>"
          class="btn btn-outline">
         View All <?= !empty($product['category_name']) ? h($product['category_name']) : 'Products' ?>
       </a>

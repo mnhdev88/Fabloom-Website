@@ -1,0 +1,284 @@
+/* ═══════════════════════════════════════════════════════════════════
+   Collection pages (collection.php): /linen, /bhagalpur-silk and the
+   product-type pages under them. Loaded only on those pages via
+   $page_extra_css. Hero, breadcrumb, product grid, FAQ and CTA reuse the
+   site-wide classes; this sheet only adds what is new here.
+════════════════════════════════════════════════════════════════════ */
+
+/* Draft notice (admins only) */
+.collection-draft {
+  background: #FFF7E0;
+  border-bottom: 1px solid var(--clr-gold-light);
+  color: var(--clr-charcoal);
+  padding: var(--sp-3) var(--sp-6);
+  font-size: var(--text-sm);
+  text-align: center;
+}
+.collection-draft code { background: rgba(0,0,0,0.06); padding: 0 4px; border-radius: var(--radius-sm); }
+
+/* Hero */
+.collection-hero .breadcrumb { margin-bottom: var(--sp-4); }
+.collection-hero__kicker {
+  display: block;
+  font-family: var(--font-script);
+  font-size: var(--text-2xl);
+  color: var(--clr-red-light);
+  margin-bottom: var(--sp-1);
+}
+.collection-hero .page-hero__subtitle { max-width: 680px; line-height: 1.7; }
+
+/* Intro: the answer paragraph and the spec list, with a photo when there is one */
+.collection-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: var(--sp-12);
+  align-items: start;
+}
+.collection-intro--no-image { grid-template-columns: minmax(0, 1fr); max-width: 860px; }
+
+.collection-lead {
+  margin-top: var(--sp-6);
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  color: var(--clr-text-primary);
+}
+
+/* Photos keep their own shape (the hub images are landscape with lettering
+   near the edge, product shots are portrait); only the height is capped. */
+.collection-intro__media img {
+  width: 100%;
+  max-height: 620px;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.collection-specs {
+  margin-top: var(--sp-8);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-lg);
+  background: var(--clr-cream);
+  padding: var(--sp-5) var(--sp-6);
+}
+.collection-specs__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  margin-bottom: var(--sp-3);
+}
+.collection-specs__list { margin: 0; }
+.collection-specs__row {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.8fr) minmax(0, 1.6fr);
+  gap: var(--sp-4);
+  padding: var(--sp-3) 0;
+  border-top: 1px solid var(--clr-border);
+  font-size: var(--text-sm);
+}
+.collection-specs__row:first-child { border-top: 0; }
+.collection-specs__row dt { font-weight: 700; color: var(--clr-charcoal); }
+.collection-specs__row dd { margin: 0; color: var(--clr-text-secondary); }
+
+.collection-intro__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  margin-top: var(--sp-6);
+}
+
+/* Hub: product-type cards */
+.collection-types__group {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  color: var(--clr-charcoal);
+  margin: var(--sp-10) 0 var(--sp-4);
+}
+.collection-types {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--sp-4);
+}
+.collection-type-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  height: 100%;
+  padding: var(--sp-5) var(--sp-6);
+  background: var(--clr-white);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-lg);
+  color: inherit;
+  transition: border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+}
+.collection-type-card:hover {
+  border-color: var(--clr-red);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+.collection-type-card__name {
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--clr-charcoal);
+}
+.collection-type-card__desc { font-size: var(--text-sm); color: var(--clr-text-secondary); line-height: 1.6; }
+.collection-type-card__more { margin-top: auto; font-size: var(--text-sm); font-weight: 600; color: var(--clr-red); }
+
+/* Products / made to order */
+.collection-grid { margin-top: var(--sp-10); }
+.collection-order {
+  max-width: 760px;
+  margin: var(--sp-10) auto 0;
+  text-align: center;
+  color: var(--clr-text-secondary);
+  line-height: 1.8;
+}
+.collection-order__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  justify-content: center;
+  margin-top: var(--sp-5);
+}
+
+/* Long-form copy */
+.collection-prose { max-width: 760px; margin: 0 auto; }
+.collection-prose h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(var(--text-2xl), 3vw, var(--text-3xl));
+  color: var(--clr-charcoal);
+  margin: var(--sp-10) 0 var(--sp-4);
+}
+.collection-prose h2:first-child { margin-top: 0; }
+.collection-prose p {
+  color: var(--clr-text-secondary);
+  line-height: 1.85;
+  margin-bottom: var(--sp-4);
+}
+
+/* Comparison table */
+.collection-compare {
+  max-width: 980px;
+  margin: var(--sp-12) auto 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.collection-compare table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  background: var(--clr-white);
+}
+.collection-compare caption {
+  caption-side: top;
+  text-align: left;
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--clr-charcoal);
+  padding-bottom: var(--sp-4);
+}
+.collection-compare th,
+.collection-compare td {
+  text-align: left;
+  vertical-align: top;
+  padding: var(--sp-3) var(--sp-4);
+  border-bottom: 1px solid var(--clr-border);
+  line-height: 1.6;
+}
+.collection-compare thead th {
+  background: var(--clr-charcoal);
+  color: var(--clr-white);
+  font-weight: 600;
+}
+.collection-compare tbody th { color: var(--clr-charcoal); font-weight: 700; white-space: nowrap; }
+.collection-compare td { color: var(--clr-text-secondary); }
+
+/* Uses, care, before you order */
+.collection-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--sp-5);
+}
+.collection-facts__card {
+  background: var(--clr-white);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-6);
+}
+.collection-facts__card h2 {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  color: var(--clr-charcoal);
+  margin-bottom: var(--sp-4);
+}
+.collection-facts__card p {
+  font-size: var(--text-sm);
+  line-height: 1.75;
+  color: var(--clr-text-secondary);
+  margin-bottom: var(--sp-3);
+}
+.collection-uses {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.collection-uses li {
+  font-size: var(--text-sm);
+  padding: var(--sp-1) var(--sp-3);
+  border-radius: var(--radius-full);
+  background: var(--clr-red-bg);
+  color: var(--clr-red-dark);
+}
+
+.collection-uses a { color: inherit; font-weight: 600; }
+.collection-uses a:hover { text-decoration: underline; }
+
+/* Related collections */
+.collection-related { margin-top: var(--sp-10); text-align: center; }
+.collection-related h2 {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  color: var(--clr-charcoal);
+  margin-bottom: var(--sp-4);
+}
+.collection-related ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  justify-content: center;
+}
+.collection-related a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--sp-5);
+  border: 1px solid var(--clr-border-dark);
+  border-radius: var(--radius-full);
+  background: var(--clr-white);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--clr-charcoal);
+}
+.collection-related a:hover { border-color: var(--clr-red); color: var(--clr-red); }
+
+@media (max-width: 1024px) {
+  .collection-intro { grid-template-columns: minmax(0, 1fr); gap: var(--sp-8); }
+  .collection-intro__media { order: -1; }
+  .collection-intro__media img { max-height: 420px; }
+}
+
+@media (max-width: 640px) {
+  .collection-lead { font-size: var(--text-base); }
+  .collection-specs { padding: var(--sp-4); }
+  .collection-specs__row { grid-template-columns: minmax(0, 1fr); gap: var(--sp-1); }
+}
