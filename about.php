@@ -188,7 +188,7 @@ require_once __DIR__ . '/includes/header.php';
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--clr-red)" stroke-width="1.8" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
             </div>
             <h3 class="service-card__title">Trust</h3>
-            <p class="service-card__desc">Over 1,000 satisfied clients across India trust Fabloom for consistent quality, transparent pricing, and on-time delivery — every single time.</p>
+            <p class="service-card__desc">Over 5,000 satisfied clients across India trust Fabloom for consistent quality, transparent pricing, and on-time delivery — every single time.</p>
           </div>
         </div>
       </div>
