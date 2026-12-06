@@ -658,6 +658,12 @@
 
   <!-- Blog posts -->
   <url>
+    <loc>https://www.thefabloom.com/blog/chikankari-hand-embroidery-made-in-house</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.thefabloom.com/blog/pure-hand-woven-khadi-linen-fabric</loc>
     <lastmod>2026-08-09</lastmod>
     <changefreq>monthly</changefreq>

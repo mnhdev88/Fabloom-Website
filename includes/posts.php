@@ -9,6 +9,61 @@
 
 return [
     [
+        'slug' => 'chikankari-hand-embroidery-made-in-house',
+        'title' => 'Chikankari, Stitch by Stitch — Hand Embroidery Made In House at Fabloom',
+        'date' => '2026-12-06',
+        'display' => '6 December 2026',
+        'image' => 'chikankari-hand-embroidery-linen-saree.webp',
+        'read' => '4 min read',
+        'excerpt' => 'How Fabloom&#8217;s own artisans in Bhagalpur and Noida hand embroider chikankari — from the blue-printed design on the hoop to finished sarees, suits and fabric, for retail, bulk and trade orders.',
+        'published' => true,
+        'body' => <<<'HTML'
+<section><p><strong>White Thread, Endless Patience</strong></p>
+<p>Some crafts announce themselves. Chikankari whispers. White thread on pale cloth, flowers that seem to rise out of the weave, tiny knots clustered like seeds, and here and there a window of open mesh where light passes straight through. It is a craft you notice the second time you look — and then cannot stop looking at.</p>
+<p>Chikankari, or chikan work, is the delicate hand embroidery long associated with Lucknow. At Fabloom, it is done in house, by our own artisans at our units in Bhagalpur and Noida, on fabrics we know from the loom up.</p>
+<hr>
+<p><strong>It Begins with a Blue Line</strong></p>
+<img src="/assets/images/blog/chikankari-work-in-progress-hoop.webp" alt="Chikankari in progress on an embroidery hoop, with the design printed in blue and white stitches being worked over it" width="619" height="1100" loading="lazy" decoding="async">
+<p>Every chikankari piece starts with the design printed onto the fabric in a washable blue. This is the artisan&#8217;s map: paisleys, creepers, leaves and little sprays of buds, all waiting to be filled in.</p>
+<p>The fabric is then stretched tight in a hoop, and the work begins — one motif at a time, one stitch at a time. In the photograph above you can see the craft half-way: a chain of stitches tracing the outline of a paisley, padded leaves sitting proud of the cloth, and clusters of knots forming flower buds, while the rest of the design still waits in blue. Once the embroidery is complete, the fabric is washed, the blue disappears, and only the white thread remains.</p>
+<hr>
+<p><strong>The Stitches That Make Chikankari</strong></p>
+<p>Chikankari is not one stitch but a whole vocabulary of them. A single piece may combine:</p>
+<ul>
+<li><strong>Phanda and murri</strong> — tiny raised knots, gathered into clusters that read as buds, berries and flower centres.</li>
+<li><strong>Padded leaves</strong> — satin-like stitches laid closely side by side so each leaf stands up from the fabric, often with a fine vein running down its centre.</li>
+<li><strong>Chain and outline stitches</strong> — the lines that trace stems, borders and the edges of each motif.</li>
+<li><strong>Bakhiya (shadow work)</strong> — stitched on the reverse so the thread glows softly through a sheer fabric.</li>
+<li><strong>Jaali</strong> — the openwork mesh, where the threads of the cloth are eased apart and held with stitches to create a net. It is among the most skilled parts of the craft.</li>
+</ul>
+<img src="/assets/images/blog/chikankari-jaali-close-up-linen.webp" alt="Close-up of white chikankari embroidery with jaali openwork, raised knots and padded leaves beside a gold zari border" width="825" height="1100" loading="lazy" decoding="async">
+<p>Look closely at a finished piece and you will find all of them working together: jaali windows framed by chains of stitches, leaves fanning out around them, and knots scattered between like dew. Tone-on-tone white keeps the effect quiet and elegant — the texture does the talking.</p>
+<hr>
+<p><strong>Why Hand Embroidery Still Matters</strong></p>
+<p>Machine embroidery can copy the outline of a chikankari design, but not its depth. Hand stitches sit at slightly different heights, knots catch the light differently, and the jaali is shaped by fingers rather than needles on a frame. The result is softer, richer and unmistakably human — and it lasts, because every stitch is secured by hand.</p>
+<p>It is also why chikankari takes time. A heavily worked saree or dupatta can carry many thousands of stitches. We think that time is the point.</p>
+<hr>
+<p><strong>The Right Fabric for the Work</strong></p>
+<p>Chikankari shines on light, fine fabrics where the thread and the cloth can play off each other. Because Fabloom weaves, dyes and finishes its own fabrics, our artisans embroider on cloth we know intimately — linen, Chanderi, mul, Kota Doria and silk — and pair the work with woven zari or tissue borders, dyed grounds and hand-finished pallus.</p>
+<p>The blush saree at the top of this article shows how far the craft can go: scattered floral butis across the body, a creeper running along the border, and a pallu blooming with bouquets of white flowers — all embroidered by hand.</p>
+<hr>
+<p><strong>Retail, Bulk &amp; Trade Orders</strong></p>
+<p>Fabloom&#8217;s chikankari is available as:</p>
+<ul>
+<li>Sarees</li>
+<li>Suits</li>
+<li>Dupattas</li>
+<li>Running Fabric</li>
+<li>Customised Designs</li>
+</ul>
+<p>We take <strong>bulk and trade orders</strong> from brands, boutiques, designers and retailers, and we can develop chikankari designs to your brief — your motifs, your placement, your choice of fabric and colour. Because weaving, dyeing and embroidery all happen in our own units, one order can cover the fabric and the finished embroidery together.</p>
+<p>Learn more about our <a href="https://www.thefabloom.com/chikankari">chikan work service</a>.</p>
+<p><em>&#8220;Chikankari cannot be hurried. Every knot, every leaf, every window of jaali is a small decision made by hand — and that is exactly what makes it beautiful.&#8221;</em> — Fabloom</p>
+<p>👉<a href="https://www.thefabloom.com/contact/"> Enquire about chikankari sarees, suits and bulk orders at <strong>thefabloom.com</strong></a></p>
+</section>
+HTML,
+    ],
+    [
         'slug' => 'pure-hand-woven-khadi-linen-fabric',
         'title' => 'Pure Hand Woven Khadi Linen Fabric — The Fabric That Wears Like Freedom',
         'date' => '2026-03-31',
