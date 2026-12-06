@@ -222,15 +222,15 @@ require_once __DIR__ . '/includes/header.php';
             </div>
             <div class="stat-label">Products &amp; Variants</div>
           </div>
-          <div class="stat-item reveal stagger-3" aria-label="1000 plus happy clients">
+          <div class="stat-item reveal stagger-3" aria-label="5000 plus happy clients">
             <div class="stat-number">
-              <span class="counter-val" data-target="1000">0</span><span class="stat-suffix">+</span>
+              <span class="counter-val" data-target="5000">0</span><span class="stat-suffix">+</span>
             </div>
             <div class="stat-label">Happy Clients</div>
           </div>
-          <div class="stat-item reveal stagger-4" aria-label="50000 plus metres exported">
+          <div class="stat-item reveal stagger-4" aria-label="150000 plus metres delivered">
             <div class="stat-number">
-              <span class="counter-val" data-target="50000">0</span><span class="stat-suffix">M+</span>
+              <span class="counter-val" data-target="150000">0</span><span class="stat-suffix">M+</span>
             </div>
             <div class="stat-label">Metres Delivered</div>
           </div>
