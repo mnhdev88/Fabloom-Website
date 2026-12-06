@@ -4,6 +4,7 @@
  * sidebar, related posts). The slug selects the entry from includes/posts.php.
  */
 require_once __DIR__ . '/includes/functions.php';
+require_once __DIR__ . '/includes/faq.php';
 
 $posts = require __DIR__ . '/includes/posts.php';
 
@@ -27,6 +28,10 @@ $page_title     = $post['title'] . ' | Fabloom Journal';
 $page_desc      = $post['excerpt'];
 $page_canonical = SITE_URL . '/blog/' . $post['slug'];
 $page_og_image  = SITE_URL . '/assets/images/blog/' . $post['image'];
+
+// Optional per-post FAQs: shown under the article and emitted as FAQPage
+// schema from the same array, so the two can never disagree.
+$faqs = $post['faqs'] ?? [];
 
 $page_schema = json_encode([
     '@context' => 'https://schema.org',
@@ -54,6 +59,7 @@ $page_schema = json_encode([
                 ['@type' => 'ListItem', 'position' => 3, 'name' => $post['title'], 'item' => $page_canonical],
             ],
         ],
+        ...($faqs ? [faq_schema_node($faqs, $page_canonical)] : []),
     ],
 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
 
@@ -102,6 +108,25 @@ require_once __DIR__ . '/includes/header.php';
               <div class="article-body">
 <?= $post['body'] ?>
               </div>
+
+              <?php if ($faqs): ?>
+              <section class="article-faq" aria-labelledby="article-faq-heading">
+                <h2 id="article-faq-heading">Frequently Asked Questions</h2>
+                <div class="faq-list">
+                  <?php foreach ($faqs as $i => $f): ?>
+                  <details class="faq-item"<?= $i === 0 ? ' open' : '' ?>>
+                    <summary class="faq-q">
+                      <span><?= h($f['q']) ?></span>
+                      <svg class="faq-chevron" viewBox="0 0 24 24" width="20" height="20" fill="none"
+                           stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                           stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </summary>
+                    <div class="faq-a"><p><?= h($f['a']) ?></p></div>
+                  </details>
+                  <?php endforeach; ?>
+                </div>
+              </section>
+              <?php endif; ?>
 
               <div style="margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--clr-border);display:flex;gap:0.75rem;flex-wrap:wrap;align-items:center;">
                 <span style="font-size:0.85rem;font-weight:700;color:var(--clr-text-secondary);">Share:</span>

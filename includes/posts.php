@@ -62,6 +62,20 @@ return [
 <p>👉<a href="https://www.thefabloom.com/contact/"> Enquire about chikankari sarees, suits and bulk orders at <strong>thefabloom.com</strong></a></p>
 </section>
 HTML,
+        'faqs' => [
+            ['q' => 'What is chikankari?',
+             'a' => 'Chikankari, or chikan work, is a delicate hand embroidery traditionally associated with Lucknow. It is worked in fine thread on light fabrics using raised knots, padded leaves, chain stitches, shadow work and openwork jaali.'],
+            ['q' => 'Is Fabloom’s chikankari done by hand, and where?',
+             'a' => 'Yes. Fabloom’s chikankari is hand embroidered in house by its own artisans, at its units in Bhagalpur, Bihar and Noida, Uttar Pradesh. The design is printed on the fabric in washable blue, embroidered by hand on a hoop, and washed once the work is complete.'],
+            ['q' => 'What is jaali in chikankari?',
+             'a' => 'Jaali is the openwork mesh in chikankari. The threads of the fabric are eased apart and held with stitches to form a small net, so light passes through the cloth. It is one of the most skilled parts of the craft.'],
+            ['q' => 'Which fabrics are best for chikankari?',
+             'a' => 'Light, fine fabrics show chikankari best, because the thread and the shadow work glow through the cloth. Fabloom embroiders chikankari on linen, Chanderi, mul, Kota Doria and silk.'],
+            ['q' => 'Does Fabloom take bulk and trade orders for chikankari?',
+             'a' => 'Yes. Fabloom takes bulk and trade orders for chikankari sarees, suits, dupattas and running fabric from brands, boutiques, designers and retailers, and can develop custom chikankari designs to a brief. Send your requirement through the enquiry form or contact page.'],
+            ['q' => 'How should chikankari be washed?',
+             'a' => 'Hand wash chikankari gently in cold water with a mild detergent, or dry clean it on silk. Do not wring or scrub the embroidery, and iron on the reverse over a soft towel.'],
+        ],
     ],
     [
         'slug' => 'pure-hand-woven-khadi-linen-fabric',
@@ -116,6 +130,18 @@ Discover sarees, suits, running fabric and customised designs in pure hand woven
 <p>👉<a href="https://www.thefabloom.com/contact/"> Contact now at <strong>thefabloom.com</strong></a></p>
 </section></p>
 HTML,
+        'faqs' => [
+            ['q' => 'What is khadi linen?',
+             'a' => 'Khadi linen is linen fabric that is hand spun and hand woven on a traditional loom rather than a power loom. The handwork gives it a natural slub, an irregular texture and a soft, breathable hand.'],
+            ['q' => 'Is khadi linen good for summer?',
+             'a' => 'Yes. Linen is one of the most breathable natural fibres, and the open weave of hand woven khadi linen lets air move freely, which keeps it cool and comfortable in hot and humid Indian weather.'],
+            ['q' => 'Does khadi linen get softer with washing?',
+             'a' => 'Yes. Pure hand woven khadi linen becomes softer and more supple with every wash and wear, while keeping its natural texture.'],
+            ['q' => 'How should khadi linen be washed?',
+             'a' => 'Wash khadi linen gently in cold water, by hand or on a gentle machine cycle, with a mild detergent. Do not wring it; press the water out, dry it in the shade, and iron on a medium setting while slightly damp. Store it folded rather than on a hanger.'],
+            ['q' => 'What can I order in khadi linen from Fabloom?',
+             'a' => 'Fabloom offers pure hand woven khadi linen as sarees, suits and dress material, running fabric by the metre, and customised designs, coloured with azo-free dyes.'],
+        ],
     ],
     [
         'slug' => 'mul-chanderi-the-art-of-multiblock-printing',
@@ -158,6 +184,16 @@ HTML,
 <p><em>&#8220;Mul Chanderi was always extraordinary. We simply gave it a new way to be seen.&#8221;</em> — Fabloom</p>
 </section></p>
 HTML,
+        'faqs' => [
+            ['q' => 'What is mul Chanderi?',
+             'a' => 'Mul Chanderi is a very light, soft Chanderi fabric with a gentle natural sheen. It drapes easily and stays comfortable in warm weather, which makes it popular for sarees and suits.'],
+            ['q' => 'What is multiblock printing?',
+             'a' => 'Multiblock printing builds a design with several hand carved blocks, one stamp at a time, each block adding a colour or part of the motif. The layers interlock to give a richer, more detailed print than a single block.'],
+            ['q' => 'Are Fabloom’s mul Chanderi prints azo-free?',
+             'a' => 'Yes. Fabloom uses azo-free colour processes for its dyeing and block print work on mul Chanderi, which is safer for the wearer, the artisans and the environment.'],
+            ['q' => 'Can I order a custom multiblock print on mul Chanderi?',
+             'a' => 'Yes. Fabloom’s mul Chanderi multiblock collection covers sarees, suits and running fabric, and custom designs can be developed with its artisan team to your motif and colour palette.'],
+        ],
     ],
     [
         'slug' => 'hand-brush-work',
@@ -203,6 +239,16 @@ HTML,
 <p>Come and tell us your vision. We will put it on fabric.</p>
 </section></p>
 HTML,
+        'faqs' => [
+            ['q' => 'What is hand brush work on fabric?',
+             'a' => 'Hand brush work is colour and pattern painted directly onto fabric with a brush by a skilled artisan, rather than printed by a machine, block or screen. Each piece is painted individually, so no two are identical.'],
+            ['q' => 'How is hand brush work different from printing?',
+             'a' => 'A print repeats the same design mechanically, while hand brush work is painted stroke by stroke. The artisan can change colour, scale and placement on every piece, so the design can flow freely across a saree, suit or dupatta.'],
+            ['q' => 'Can I get a custom hand brush design?',
+             'a' => 'Yes. Fabloom’s hand brush work is done in house, so motifs, colours and placement can be developed to your own idea or sketch, on sarees, suits, dupattas and fabric.'],
+            ['q' => 'How should hand brush painted fabric be cared for?',
+             'a' => 'Hand wash in cold water with a mild detergent, do not scrub the painted area, and dry in the shade. Dry cleaning is the safest choice for heavily worked pieces.'],
+        ],
     ],
     [
         'slug' => 'pure-kota-doria-chemical-free-block-print',
@@ -283,6 +329,16 @@ HTML,
 <p>Elevate your wardrobe with the sheer elegance of Kota Doria and the soulful touch of hand-block prints. Explore our latest collection of chemical-free, discharge-printed fabrics today and feel the difference of true purity.</p>
 </section></p>
 HTML,
+        'faqs' => [
+            ['q' => 'What is Kota Doria fabric?',
+             'a' => 'Kota Doria is a very light woven fabric from Rajasthan, known for its small square checks called khat. It is traditionally woven from a blend of cotton and silk, which makes it airy and sheer.'],
+            ['q' => 'What is discharge block printing?',
+             'a' => 'Discharge block printing removes colour from an already dyed fabric to create the pattern, using hand carved blocks. Because the design is formed within the fibre rather than sitting on top, the print stays soft to the touch.'],
+            ['q' => 'Is Fabloom’s Kota Doria chemical-free?',
+             'a' => 'Fabloom’s Kota Doria line uses a chemical-free dyeing process in its own production unit, avoiding harsh toxins so the fabric stays soft and kind to the skin.'],
+            ['q' => 'What can I order in Kota Doria from Fabloom?',
+             'a' => 'Fabloom’s pure Kota Doria range is available as sarees, suits and co-ords, and running fabric, and can be fully customised in print and placement for designers and brands.'],
+        ],
     ],
     [
         'slug' => 'the-timeless-art-of-block-printing-and-the-magic-of-the-steam-process',
@@ -306,6 +362,16 @@ HTML,
 <p>Block printing is not just a process—it’s an art form that connects the past with the present. And through dedication, patience, and the artistry of steaming, Fabloom continues to keep this timeless tradition alive.</p>
 </section></p>
 HTML,
+        'faqs' => [
+            ['q' => 'Why are block printed fabrics steamed?',
+             'a' => 'Steaming fixes the colours into the fabric, especially in discharge and fancy block prints, so the print comes out sharp and vivid and stays long lasting through use and washing.'],
+            ['q' => 'How long does the steam process take?',
+             'a' => 'The steam process for block printed fabric takes about 4 to 5 hours. The sarees, suits and dupattas are then opened to reveal the finished print.'],
+            ['q' => 'Which fabrics can be block printed?',
+             'a' => 'Block printing works on many natural fabrics, including silk, Chanderi, mul, Kota Doria and linen. Fine, lightweight fabrics need particular care in printing and steaming.'],
+            ['q' => 'Does Fabloom take custom block print orders?',
+             'a' => 'Yes. Fabloom does block printing in house and takes custom block print orders from designers, boutiques and brands, with the design, colour and placement made to the buyer’s brief.'],
+        ],
     ],
     [
         'slug' => 'bhagalpur-the-silk-city-a-journey-of-tussar-silk-fablooms-heritage-handwoven-sarees',
@@ -365,6 +431,16 @@ HTML,
 <p>✅ 40+ years of heritage in <strong>Bhagalpur silk weaving</strong><br>✅ Authentic <strong>Tussar silk handwoven sarees</strong><br>✅ In-house <strong>hand dyeing and block printing departments</strong><br>✅ Eco-friendly fabrics with <strong>azo-free dyes</strong><br>✅ <strong>Customised block prints</strong> for individual and designer needs</p>
 </section></p>
 HTML,
+        'faqs' => [
+            ['q' => 'Why is Bhagalpur called the Silk City?',
+             'a' => 'Bhagalpur, on the banks of the Ganga in Bihar, has been a centre of silk weaving for centuries and is best known for its tussar silk. Handlooms are still worked in many homes in the villages around the city.'],
+            ['q' => 'What is tussar silk?',
+             'a' => 'Tussar silk is a wild silk made from the cocoons of non-mulberry silkworms. It has a natural golden tone, a textured hand and a soft sheen, and it is the silk most associated with Bhagalpur.'],
+            ['q' => 'Are Fabloom’s tussar silk sarees handwoven?',
+             'a' => 'Yes. Fabloom’s heritage sarees are woven on traditional handlooms by skilled weavers in the Bhagalpur region, and can be dyed and hand block printed in house.'],
+            ['q' => 'Does Fabloom use azo-free dyes on silk?',
+             'a' => 'Yes. Fabloom uses eco-friendly, azo-free dyes for its silk, keeping the colour rich while being safer for the wearer and the environment.'],
+        ],
     ],
     [
         'slug' => 'fabloom-bhagalpur-40-years-of-craft-innovation-tradition',
@@ -391,5 +467,15 @@ HTML,
 <p>As Fabloom steps into its next chapter, it continues to embody Bhagalpur’s spirit: resilient, artistic, and endlessly evolving. For those who love fabrics that tell a story—of soil, of hands, of heritage—Fabloom remains a name you can always trust.</p>
 </section><span><span><span>by</span><span><a href="https://www.thefabloom.com/author/admin/">Fabloom</a></span></span><span>/</span><span><span>25/08/2025</span></span><span>/</span><span><span>in</span><span><a href="https://www.thefabloom.com/category/linen-print/">Linen Print</a></span></span></span>
 HTML,
+        'faqs' => [
+            ['q' => 'How long has Fabloom been in the textile business?',
+             'a' => 'Fabloom has been in textiles for over 40 years. It began in Bhagalpur, Bihar, India’s Silk City, with a focus on traditional block printing and handcrafted fabric.'],
+            ['q' => 'Does Fabloom do its own block printing?',
+             'a' => 'Yes. Fabloom has its own in-house block print department, so every print is made under its own roof, and it takes customised block print orders for designers, boutiques and individual buyers.'],
+            ['q' => 'What is Malai Chanderi block print?',
+             'a' => 'Malai Chanderi block print is Fabloom’s process of block printing soft Malai Chanderi fabric using azo-free dyes, combining the fabric’s natural sheen with eco-friendly colour.'],
+            ['q' => 'Who does Fabloom work with?',
+             'a' => 'Fabloom works with fashion designers, boutiques, brands and individual customers across India, creating exclusive and customised fabrics as well as ready designs.'],
+        ],
     ],
 ];
