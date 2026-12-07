@@ -15,7 +15,7 @@ function admin_logout_url(): string {
 
 /**
  * Emit the opening HTML shell up to <main>.
- * $active: 'dashboard' | 'products' | 'orders'
+ * $active: 'dashboard' | 'products' | 'orders' | 'enquiries'
  */
 function admin_html_open(string $title, string $active = ''): void {
     $flash_success = get_flash('success');
@@ -25,6 +25,7 @@ function admin_html_open(string $title, string $active = ''): void {
         'dashboard' => ['label' => 'Dashboard',  'href' => SITE_URL . '/admin/index',    'icon' => '&#9732;'],
         'products'  => ['label' => 'Products',   'href' => SITE_URL . '/admin/products', 'icon' => '&#9635;'],
         'orders'    => ['label' => 'Orders',     'href' => SITE_URL . '/admin/orders',   'icon' => '&#9638;'],
+        'enquiries' => ['label' => 'Enquiries',  'href' => SITE_URL . '/admin/enquiries', 'icon' => '&#9993;'],
     ];
     ?>
 <!DOCTYPE html>

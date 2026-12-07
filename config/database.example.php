@@ -67,7 +67,9 @@ define('MAIL_TO', [
 
 // The envelope sender. This MUST be an address on your own domain or the
 // mail will be rejected/spam-foldered — never put the visitor's address here.
-define('MAIL_FROM',      'no-reply@thefabloom.com');
+// Must be a real mailbox on the hosting account: Hostinger silently drops
+// mail() sent from an address that does not exist (no-reply@ was lost).
+define('MAIL_FROM',      'info@thefabloom.com');
 define('MAIL_FROM_NAME', SITE_NAME);
 
 /**
