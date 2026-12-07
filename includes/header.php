@@ -129,6 +129,29 @@ $page_schema   = $page_schema   ?? '';
         <a href="https://x.com/fabloomsilk" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
         <a href="https://www.linkedin.com/in/anas-sami-967639132/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
       </div>
+
+      <!-- Cart + Auth: in the top bar beside the socials. The top bar is
+           hidden on phones, where the bottom nav carries the cart and the
+           mobile menu carries login. -->
+      <div class="topbar__actions">
+        <a href="<?= SITE_URL ?>/cart" class="topbar-cart" aria-label="Shopping cart (<?= $_cart_count ?> items)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 001.95-1.57L23 6H6"/></svg>
+          <span>Cart</span>
+          <span class="cart-badge"<?= $_cart_count > 0 ? '' : ' style="display:none"' ?>><?= (int) $_cart_count ?></span>
+        </a>
+        <?php if ($_user): ?>
+          <a href="<?= SITE_URL ?>/account/dashboard" class="topbar-account">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span><?= h(explode(' ', $_user['name'])[0]) ?></span>
+          </a>
+          <a href="<?= SITE_URL ?>/account/logout" class="topbar-account topbar-account--logout">Logout</a>
+        <?php else: ?>
+          <a href="<?= SITE_URL ?>/account/login" class="topbar-account">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span>Login / Register</span>
+          </a>
+        <?php endif; ?>
+      </div>
     </div>
   </div>
 
@@ -213,32 +236,6 @@ $page_schema   = $page_schema   ?? '';
         </div>
         <div class="nav-item"><a href="<?= SITE_URL ?>/contact" class="nav-link <?= basename($_SERVER['PHP_SELF']) === 'contact.php' ? 'active' : '' ?>">Contact</a></div>
       </nav>
-
-      <!-- Cart + Auth -->
-      <div class="nav-actions">
-        <a href="<?= SITE_URL ?>/cart" class="nav-cart" aria-label="Shopping cart (<?= $_cart_count ?> items)">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 001.95-1.57L23 6H6"/></svg>
-          <?php if ($_cart_count > 0): ?>
-            <span class="cart-badge"><?= $_cart_count ?></span>
-          <?php endif; ?>
-        </a>
-
-        <?php if ($_user): ?>
-          <div class="nav-item nav-item--user">
-            <a href="<?= SITE_URL ?>/account/dashboard" class="nav-link nav-user-link">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-              <?= h(explode(' ', $_user['name'])[0]) ?>
-            </a>
-            <div class="nav-dropdown" role="menu">
-              <a href="<?= SITE_URL ?>/account/dashboard" role="menuitem">My Account</a>
-              <a href="<?= SITE_URL ?>/account/orders" role="menuitem">My Orders</a>
-              <a href="<?= SITE_URL ?>/account/logout" role="menuitem">Logout</a>
-            </div>
-          </div>
-        <?php else: ?>
-          <a href="<?= SITE_URL ?>/account/login" class="btn btn-primary nav-cta desktop-only">Login / Register</a>
-        <?php endif; ?>
-      </div>
 
       <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
         <span></span><span></span><span></span>
