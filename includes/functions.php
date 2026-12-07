@@ -123,14 +123,16 @@ function send_notification(
     $text  = preg_replace("/[ \t]+\n/", "\n", $text);
     $text  = preg_replace("/\n{3,}/", "\n\n", $text);
 
+    // base64 keeps every line under the 998-byte SMTP limit, whatever the
+    // HTML looks like.
     $alt_part = "--$alt\r\n"
               . "Content-Type: text/plain; charset=UTF-8\r\n"
-              . "Content-Transfer-Encoding: 8bit\r\n\r\n"
-              . $text . "\r\n\r\n"
+              . "Content-Transfer-Encoding: base64\r\n\r\n"
+              . chunk_split(base64_encode($text)) . "\r\n"
               . "--$alt\r\n"
               . "Content-Type: text/html; charset=UTF-8\r\n"
-              . "Content-Transfer-Encoding: 8bit\r\n\r\n"
-              . $html_body . "\r\n\r\n"
+              . "Content-Transfer-Encoding: base64\r\n\r\n"
+              . chunk_split(base64_encode($html_body)) . "\r\n"
               . "--$alt--";
 
     if (!$attachments) {
@@ -154,6 +156,14 @@ function send_notification(
 
     $encoded_subject = '=?UTF-8?B?' . base64_encode($subject) . '?=';
 
+    // Authenticated SMTP through the mailbox when the server config has the
+    // login. Hostinger DKIM-signs that mail; plain mail() is unsigned and its
+    // messages with a Reply-To land in spam.
+    if (smtp_configured()) {
+        $recipients = array_values(array_filter(array_map('trim', explode(',', $to))));
+        return smtp_send($recipients, $encoded_subject, $headers, $body);
+    }
+
     // -f sets the envelope sender, which many hosts require for delivery.
     $ok = @mail($to, $encoded_subject, $body, implode("\r\n", $headers), '-f' . MAIL_FROM);
 
@@ -166,6 +176,84 @@ function send_notification(
 }
 
 /** Render an array of label => value pairs as a readable email table. */
+/**
+ * True when config/database.php carries an SMTP login (SMTP_HOST, SMTP_USER,
+ * SMTP_PASS). Without it send_notification() falls back to PHP mail().
+ */
+function smtp_configured(): bool {
+    return defined('SMTP_HOST') && defined('SMTP_USER') && defined('SMTP_PASS')
+        && SMTP_HOST !== '' && SMTP_USER !== '' && SMTP_PASS !== '';
+}
+
+/**
+ * Send one prepared message over implicit-TLS SMTP with AUTH LOGIN.
+ * $headers are the MIME headers built by send_notification(); Date, To,
+ * Subject and Message-ID are added here. Returns [bool ok, string error].
+ */
+function smtp_send(array $recipients, string $encoded_subject, array $headers, string $body): array {
+    $host = SMTP_HOST;
+    $port = defined('SMTP_PORT') ? (int) SMTP_PORT : 465;
+    $fail = static function (string $why, $sock = null): array {
+        if (is_resource($sock)) { @fwrite($sock, "QUIT\r\n"); @fclose($sock); }
+        error_log('Fabloom SMTP failure: ' . $why);
+        return [false, substr($why, 0, 250)];
+    };
+
+    $ctx  = stream_context_create(['ssl' => ['verify_peer' => true, 'verify_peer_name' => true]]);
+    $sock = @stream_socket_client("ssl://$host:$port", $errno, $errstr, 15, STREAM_CLIENT_CONNECT, $ctx);
+    if (!$sock) {
+        return $fail("connect $host:$port: $errstr ($errno)");
+    }
+    stream_set_timeout($sock, 20);
+
+    // Read one (possibly multi-line) reply and check its code.
+    $expect = static function (array $codes) use ($sock): array {
+        $reply = '';
+        while (($line = fgets($sock, 1024)) !== false) {
+            $reply .= $line;
+            if (strlen($line) < 4 || $line[3] !== '-') break;
+        }
+        return [in_array((int) substr($reply, 0, 3), $codes, true), trim($reply)];
+    };
+    $cmd = static function (string $line, array $codes) use ($sock, $expect): array {
+        fwrite($sock, $line . "\r\n");
+        return $expect($codes);
+    };
+
+    [$ok, $r] = $expect([220]);                               if (!$ok) return $fail("greeting: $r", $sock);
+    $ehlo = parse_url(SITE_URL_LIVE, PHP_URL_HOST) ?: 'localhost';
+    [$ok, $r] = $cmd("EHLO $ehlo", [250]);                    if (!$ok) return $fail("EHLO: $r", $sock);
+    [$ok, $r] = $cmd('AUTH LOGIN', [334]);                     if (!$ok) return $fail("AUTH: $r", $sock);
+    [$ok, $r] = $cmd(base64_encode(SMTP_USER), [334]);         if (!$ok) return $fail("AUTH user: $r", $sock);
+    [$ok, $r] = $cmd(base64_encode(SMTP_PASS), [235]);         if (!$ok) return $fail('AUTH rejected: check SMTP_USER / SMTP_PASS', $sock);
+    [$ok, $r] = $cmd('MAIL FROM:<' . MAIL_FROM . '>', [250]);  if (!$ok) return $fail("MAIL FROM: $r", $sock);
+    $accepted = 0;
+    foreach ($recipients as $rcpt) {
+        [$ok, $r] = $cmd('RCPT TO:<' . $rcpt . '>', [250, 251]);
+        if ($ok) { $accepted++; } else { error_log("Fabloom SMTP: recipient refused <$rcpt>: $r"); }
+    }
+    if ($accepted === 0) return $fail('no recipient accepted', $sock);
+    [$ok, $r] = $cmd('DATA', [354]);                           if (!$ok) return $fail("DATA: $r", $sock);
+
+    $domain = substr(strrchr(MAIL_FROM, '@') ?: '@localhost', 1);
+    $all_headers = array_merge([
+        'Date: ' . date('r'),
+        'To: ' . implode(', ', $recipients),
+        'Subject: ' . $encoded_subject,
+        'Message-ID: <' . bin2hex(random_bytes(12)) . '@' . $domain . '>',
+    ], $headers);
+
+    $data = implode("\r\n", $all_headers) . "\r\n\r\n" . $body;
+    $data = preg_replace("/\r\n|\r|\n/", "\r\n", $data);      // CRLF only
+    $data = preg_replace('/^\./m', '..', $data);               // dot-stuffing
+    fwrite($sock, $data . "\r\n.\r\n");
+    [$ok, $r] = $expect([250]);                                if (!$ok) return $fail("message refused: $r", $sock);
+
+    @fwrite($sock, "QUIT\r\n");
+    @fclose($sock);
+    return [true, ''];
+}
+
 function mail_table(array $rows): string {
     $out = '<table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse;font:14px/1.6 Arial,Helvetica,sans-serif;color:#1C1917">';
     foreach ($rows as $label => $value) {

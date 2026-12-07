@@ -72,6 +72,15 @@ define('MAIL_TO', [
 define('MAIL_FROM',      'info@thefabloom.com');
 define('MAIL_FROM_NAME', SITE_NAME);
 
+// Send through the MAIL_FROM mailbox with an SMTP login. Hostinger DKIM-signs
+// that mail, so notifications reach the inbox; plain PHP mail() is unsigned
+// and its enquiry emails (they carry a Reply-To) were filed as spam.
+// Leave SMTP_PASS empty to fall back to mail().
+define('SMTP_HOST', 'smtp.hostinger.com');
+define('SMTP_PORT', 465);                      // implicit TLS
+define('SMTP_USER', 'info@thefabloom.com');    // the full mailbox address
+define('SMTP_PASS', '');                       // the mailbox password
+
 /**
  * Non-fatal database handle.
  *
