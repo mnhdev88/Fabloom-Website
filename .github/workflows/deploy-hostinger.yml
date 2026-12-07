@@ -1,0 +1,64 @@
+# Deploy main to the live site on Hostinger (thefabloom.com) on every push.
+#
+# Uploads over SSH with rsync into the website's public_html. Files that exist
+# only on the server are never touched: config/database.php (live DB
+# credentials) is excluded, and nothing is deleted on the server, so a file
+# removed from git must also be removed from the server by hand.
+#
+# Needs one repository secret, HOSTINGER_SSH_KEY: the private half of the deploy
+# key whose public half is added in hPanel > Advanced > SSH Access.
+
+name: Deploy to Hostinger
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-hostinger
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SSH_HOST: 187.124.207.58
+      SSH_PORT: 65002
+      SSH_USER: u482760884
+      TARGET: /home/u482760884/domains/thefabloom.com/public_html/
+      # Public host key of the server, pinned so the upload cannot be
+      # redirected to another machine.
+      KNOWN_HOST: "[187.124.207.58]:65002 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICyCPKwOgqbUsNlYwUNS8+x6bNhcoIJYTwYAq+sg3TlZ"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up SSH
+        env:
+          SSH_KEY: ${{ secrets.HOSTINGER_SSH_KEY }}
+        run: |
+          if [ -z "$SSH_KEY" ]; then
+            echo "::error::Secret HOSTINGER_SSH_KEY is not set"; exit 1
+          fi
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$KNOWN_HOST" > ~/.ssh/known_hosts
+
+      - name: Upload site
+        run: |
+          rsync -rlptvz --omit-dir-times \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='setup/' \
+            --exclude='deploy/' \
+            --exclude='_backup-html/' \
+            --exclude='.cpanel.yml' \
+            --exclude='config/database.php' \
+            -e "ssh -i ~/.ssh/deploy_key -p $SSH_PORT -o StrictHostKeyChecking=yes" \
+            ./ "$SSH_USER@$SSH_HOST:$TARGET"
+
+      - name: Check the site answers
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' -A 'Mozilla/5.0' https://www.thefabloom.com/)
+          echo "Home page: $code"
+          [ "$code" = "200" ]
