@@ -89,7 +89,7 @@
       </nav>
 
       <div class="footer__bottom">
-        <p>© <?= date('Y') ?> Fabloom Group of Company. All Rights Reserved.</p>
+        <p>© <?= date('Y') ?> Fabloom Group of Company. All Rights Reserved. A group company of <a href="<?= SITE_URL ?>/certifications#addaxiis-iec">Addaxiis Trading Pvt. Ltd.</a></p>
         <p class="footer-credit">Designed &amp; Developed by <a href="https://panahinfosystem.com" target="_blank" rel="noopener noreferrer">Panah Infosystem</a></p>
       </div>
     </div>

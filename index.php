@@ -243,10 +243,10 @@ require_once __DIR__ . '/includes/header.php';
       <div class="container">
         <div class="about-split">
           <div class="about-split__img reveal-left">
-            <img src="assets/images/infra-facility-1.jpg"
-                 alt="Fabloom artisans working on handloom fabric in Bhagalpur"
+            <img src="assets/images/fabloom-block-printing-team.webp"
+                 alt="Fabloom team at the block printing table with a hand block printed fabric"
                  loading="lazy"
-                 width="600" height="560"
+                 width="738" height="800"
                  onerror="this.src='https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&q=80'">
             <div class="about-img-badge hero-badge">
               <span class="badge-num">45+</span>

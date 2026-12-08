@@ -89,8 +89,11 @@ require_once __DIR__ . '/includes/header.php';
             <p style="color:var(--clr-text-secondary);line-height:1.85;margin-bottom:1rem;">
               Our roots run deep in the handloom heritage of Bhagalpur. Every artisan who works at Fabloom carries knowledge passed down through generations — knowledge of warp and weft, of natural dyes, of the subtle art of creating fabrics that breathe, drape, and endure. We honour this heritage every day, while continuously innovating to meet the demands of modern fashion, home décor, and export markets.
             </p>
-            <p style="color:var(--clr-text-secondary);line-height:1.85;margin-bottom:2rem;">
+            <p style="color:var(--clr-text-secondary);line-height:1.85;margin-bottom:1rem;">
               From pure silk and premium linen to block-printed masterpieces and digitally rendered contemporary designs — every fabric that leaves our Bhagalpur facility carries the mark of rigorous craftsmanship, eco-conscious production, and an unwavering commitment to excellence that is simply unmatched.
+            </p>
+            <p style="color:var(--clr-text-secondary);line-height:1.85;margin-bottom:2rem;padding:1rem 1.25rem;background:var(--clr-cream);border-left:3px solid var(--clr-red);border-radius:10px;">
+              <strong style="color:var(--clr-charcoal);">Group company:</strong> Fabloom is a group company of <strong style="color:var(--clr-charcoal);">Addaxiis Trading Pvt. Ltd.</strong>, Aligarh, Uttar Pradesh, our export and trading company, which holds our Importer-Exporter Code (IEC). <a href="<?= SITE_URL ?>/certifications" style="color:var(--clr-red);font-weight:600;white-space:nowrap;">See our registrations &rarr;</a>
             </p>
             <ul class="usp-list">
               <li class="usp-item">
