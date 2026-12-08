@@ -168,7 +168,16 @@ $page_schema   = $page_schema   ?? '';
 
       <nav class="nav-menu" role="navigation" aria-label="Main navigation">
         <div class="nav-item"><a href="<?= SITE_URL ?>/" class="nav-link <?= basename($_SERVER['PHP_SELF']) === 'index.php' ? 'active' : '' ?>">Home</a></div>
-        <div class="nav-item"><a href="<?= SITE_URL ?>/about" class="nav-link <?= basename($_SERVER['PHP_SELF']) === 'about.php' ? 'active' : '' ?>">About</a></div>
+        <div class="nav-item">
+          <a href="<?= SITE_URL ?>/about" class="nav-link <?= in_array(basename($_SERVER['PHP_SELF']), ['about.php', 'certifications.php'], true) ? 'active' : '' ?>" aria-haspopup="true">
+            About
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <div class="nav-dropdown" role="menu">
+            <a href="<?= SITE_URL ?>/about" role="menuitem">About Us</a>
+            <a href="<?= SITE_URL ?>/certifications" role="menuitem">Certifications</a>
+          </div>
+        </div>
         <div class="nav-item nav-item--mega">
           <a href="<?= SITE_URL ?>/products" class="nav-link <?= in_array(basename($_SERVER['PHP_SELF']), ['products.php', 'product.php', 'collection.php'], true) ? 'active' : '' ?>" aria-haspopup="true">
             Products
@@ -252,6 +261,9 @@ $page_schema   = $page_schema   ?? '';
     <nav class="mobile-nav-links" aria-label="Mobile navigation">
       <a href="<?= SITE_URL ?>/">Home</a>
       <a href="<?= SITE_URL ?>/about">About Us</a>
+      <div class="mobile-nav-sub">
+        <a href="<?= SITE_URL ?>/certifications">Certifications</a>
+      </div>
       <a href="<?= SITE_URL ?>/products">Products</a>
       <div class="mobile-nav-sub">
         <a href="<?= h(hub_url('linen')) ?>">Linen Fabrics</a>

@@ -33,6 +33,7 @@
             <li><a href="<?= h(service_url('hand-shibori-tie-dye')) ?>">Shibori &amp; Tie-Dye</a></li>
             <li><a href="<?= h(service_url('chikankari')) ?>">Chikan Work</a></li>
             <li><a href="<?= SITE_URL ?>/infrastructure">Infrastructure</a></li>
+            <li><a href="<?= SITE_URL ?>/certifications">Certifications</a></li>
             <li><a href="<?= SITE_URL ?>/blog">Blog</a></li>
             <li><a href="<?= SITE_URL ?>/contact">Contact</a></li>
             <li><a href="<?= SITE_URL ?>/locations/south-india-fabric-supplier">Areas We Supply</a></li>
