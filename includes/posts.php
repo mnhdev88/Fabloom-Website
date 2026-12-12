@@ -161,21 +161,21 @@ At The Fabloom, pure hand woven khadi linen is not a product category. It is a b
 Khadi, at its heart, is fabric that is hand-spun and hand-woven. It carries with it a philosophy as much as a process — rooted in self-reliance, sustainability, and the dignity of artisan labour. Linen, on the other hand, is one of the world&#8217;s oldest natural fibres, derived from the flax plant, celebrated for centuries for its breathability, strength, and effortless texture.<br>
 When you bring these two together — the hand-woven discipline of khadi with the natural elegance of linen — what you get is pure hand woven khadi linen fabric. A textile that is breathable and cool in India&#8217;s intense heat, naturally textured with a character that only gets better with age, entirely free from synthetic processing, and made by a human hand from start to finish.</p>
 <h3>No machine replication. No shortcuts. Just pure craft.</h3>
-<p>Why Pure Hand Woven Khadi Linen is Trending — and Why It Should Be<br>
-There is a reason that pure hand woven khadi linen fabric is finding its way back into wardrobes, design studios, and fashion conversations across India and beyond. In a world exhausted by fast fashion, people are remembering what quality feels like. What intention feels like. What wearing something truly natural and truly handmade feels like.<br>
+<h2>Why Pure Hand Woven Khadi Linen is Trending — and Why It Should Be</h2>
+<p>There is a reason that pure hand woven khadi linen fabric is finding its way back into wardrobes, design studios, and fashion conversations across India and beyond. In a world exhausted by fast fashion, people are remembering what quality feels like. What intention feels like. What wearing something truly natural and truly handmade feels like.<br>
 Hand woven khadi linen sits at the intersection of everything the conscious modern wardrobe is looking for:<br>
 It breathes like nothing else. Linen is one of the most breathable natural fibres on the planet, and when woven by hand on a traditional loom, its open weave structure allows air to circulate freely. For the Indian climate — warm, humid, and unforgiving — pure hand woven khadi linen is not just comfortable, it is transformative.<br>
 It carries texture with dignity. The slight irregularities in hand woven khadi linen are not flaws. They are the fingerprints of the artisan who made it. Each thread placed by a human hand gives the fabric a depth and character that machine-made linen can never replicate. This is texture that tells a story.<br>
 It ages beautifully. Pure hand woven khadi linen becomes softer, more supple, and more beautiful with every wash and every wear. It does not fade into dullness — it deepens into character. This is a fabric built for a lifetime, not a season.<br>
 It is naturally sustainable. Flax requires very little water to grow compared to cotton. Hand weaving requires no electricity, no heavy machinery, and no industrial waste. Pure hand woven khadi linen fabric has one of the smallest environmental footprints in the entire textile world — and one of the largest human footprints. Every metre has a maker.</p>
-<h3>The Fabloom Approach to Pure Hand Woven Khadi Linen</h3>
+<h2>The Fabloom Approach to Pure Hand Woven Khadi Linen</h2>
 <p>At The Fabloom, we source our pure hand woven khadi linen fabric with the same care and intention with which it is made. We work directly with weavers whose craft has been passed down through generations — artisans who understand that the quality of the thread, the tension of the loom, and the patience of the process all find their way into the final fabric.<br>
 We believe in complete transparency about what we offer. When we say pure hand woven khadi linen, we mean:</p>
 <p>100% natural fibre — no synthetic blends, no hidden polyester, no compromise on the linen&#8217;s natural breathability<br>
 Hand woven on traditional looms — not power looms, not semi-automated setups, but the real process, done by hand<br>
 Handspun khadi base — supporting the philosophy and the people behind it<br>
 Azo-free dye process — our signature commitment to colour that is safe for your skin, the artisan, and the environment</p>
-<h3>What Can You Create with Pure Hand Woven Khadi Linen?</h3>
+<h2>What Can You Create with Pure Hand Woven Khadi Linen?</h2>
 <p>The beauty of pure hand woven khadi linen fabric is its extraordinary versatility. It moves between formal and casual, traditional and contemporary, with an ease that few fabrics can manage.<br>
 <strong>At The Fabloom, our pure hand woven khadi linen is available as:</strong></p>
 <p>Sarees — six yards of breathable, graceful drape that wears beautifully through every season<br>
@@ -183,17 +183,17 @@ Suits and dress material — perfect for the woman who wants to stay cool withou
 Running fabric by the metre — for those with a specific silhouette, a designer vision, or a very personal creation in mind<br>
 Customised designs — bring your colour, your motif, your mood, and we will work with you to bring it to life on khadi linen</p>
 <p>Whether you are dressing for a summer wedding, a long afternoon of work, a quiet day of travel, or simply the everyday luxury of wearing something real — pure hand woven khadi linen has the answer.</p>
-<h3>Caring for Your Pure Hand Woven Khadi Linen Fabric</h3>
+<h2>Caring for Your Pure Hand Woven Khadi Linen Fabric</h2>
 <p>Because pure hand woven khadi linen is a natural, living fabric, a little care goes a long way toward preserving its beauty for years.<br>
 Wash gently in cold water, either by hand or on a gentle machine cycle. Avoid harsh detergents — a mild, natural soap is ideal. Do not wring or twist; instead, press the water out gently and lay flat or hang to dry in the shade. Iron on a medium setting while slightly damp for a crisp finish, or embrace its natural slight texture for a relaxed, effortless look. Store folded, not on a hanger, to maintain the weave&#8217;s integrity over time.<br>
 The more you wear it, the more it loves you back.</p>
-<h3>Khadi Linen and the Fabloom Philosophy</h3>
+<h2>Khadi Linen and the Fabloom Philosophy</h2>
 <p>At The Fabloom, we have always believed that what you wear carries an energy — and pure hand woven khadi linen carries the best kind. The energy of patience. Of skill. Of a tradition that refused to be replaced by convenience. Of earth-grown fibre and human-spun thread meeting in a fabric that is genuinely good for you, good for the artisan, and good for the world.<br>
 We are not simply selling fabric. We are inviting you into a slower, more intentional relationship with what you wear. And pure hand woven khadi linen is, perhaps more than any other textile, the perfect place to begin that journey.<br>
 <em><strong>&#8220;</strong>In every thread of hand woven khadi linen, there is a hand that worked, a loom that sang, and a story waiting to be worn.<strong>&#8220;</strong></em><br>
 <strong><em>— The Fabloom</em></strong></p>
-<p>Explore Our Pure Hand Woven Khadi Linen Collection<br>
-Discover sarees, suits, running fabric and customised designs in pure hand woven khadi linen — crafted with azo-free colours, artisan hands, and a philosophy that puts people and the planet first.</p>
+<h2>Explore Our Pure Hand Woven Khadi Linen Collection</h2>
+<p>Discover sarees, suits, running fabric and customised designs in pure hand woven khadi linen — crafted with azo-free colours, artisan hands, and a philosophy that puts people and the planet first.</p>
 <p>👉<a href="https://www.thefabloom.com/contact/"> Contact now at <strong>thefabloom.com</strong></a></p>
 </section></p>
 HTML,
@@ -220,20 +220,20 @@ HTML,
         'excerpt' => 'Mul Chanderi &amp; the Art of Multiblock Printing — Fabloom Gives a Timeless Fabric a New Definition Mul Chanderi — Softness Redefined There are fabrics that drape, and t…',
         'published' => true,
         'body' => <<<'HTML'
-<section><p><strong>Mul Chanderi — Softness Redefined</strong></p>
+<section><h2>Mul Chanderi — Softness Redefined</h2>
 <p>There are fabrics that drape, and then there are fabrics that breathe. Mul Chanderi belongs to that rare second world — a weave so feather-light, so naturally luminous, that the moment it falls against the skin, everything else fades. It is no surprise that in today&#8217;s world, where women seek both comfort and grace, Mul Chanderi has found itself at the very heart of fashion conversations.</p>
 <p>At Fabloom, we noticed this quiet revolution early. We saw women turning toward this fabric not just for its beauty, but for what it represents — a conscious, considered choice. Soft. Elegant. Effortless. And we asked ourselves: what would happen if we married the delicacy of Mul Chanderi with the soulfulness of multiblock hand printing?</p>
 <hr>
-<p><strong>Multiblock Printing — A Language Written in Colour</strong></p>
+<h2>Multiblock Printing — A Language Written in Colour</h2>
 <p>Block printing is not just a technique — it is a conversation. A dialogue between artisan and cloth, between pattern and purpose, between the past and the present. At Fabloom, we have taken this ancient craft and applied it to the gentle canvas of Mul Chanderi with the utmost care and intentionality.</p>
 <p>What sets our multiblock print process apart is its layered complexity. Each design is built block by block — one stamp at a time — allowing colours to interlock, motifs to cascade, and patterns to bloom across the fabric in ways that no digital print can ever replicate. The result is not just a design. It is a fingerprint.</p>
 <p><em>&#8220;Every block that touches the cloth leaves behind something irreplaceable — the pulse of a human hand, the warmth of intention.&#8221;</em> — The Fabloom Design Philosophy</p>
 <hr>
-<p><strong>Azo-Free Colour — Beautiful, Inside and Out</strong></p>
+<h2>Azo-Free Colour — Beautiful, Inside and Out</h2>
 <p>Beauty without responsibility is incomplete. That is why, from the very beginning, Fabloom has made an unwavering commitment to azo-free colour processes across all our dye and block print work on Mul Chanderi.</p>
 <p>Azo-free dyes are free from harmful aromatic compounds, making them safe for the wearer, kinder to the artisans who work with them, and gentler on the earth. The colours are rich, the depth is extraordinary — but the conscience is clear. This is what we mean when we say that Fabloom fabrics are beautiful, inside and out.</p>
 <hr>
-<p><strong>From Sarees to Running Fabric — A World of Mul Chanderi</strong></p>
+<h2>From Sarees to Running Fabric — A World of Mul Chanderi</h2>
 <p>When we say Mul Chanderi has found a new definition at Fabloom, we mean it across every form this fabric can take. Our multiblock print collection currently includes:</p>
 <ul>
 <li>Sarees</li>
@@ -244,7 +244,7 @@ HTML,
 <p>Whether you are looking for a six-yard canvas that tells a story at every pleat, a suit fabric that carries hand-crafted elegance into everyday wear, or running metre for your most personal creation — Fabloom&#8217;s Mul Chanderi multiblock collection speaks to every form of the craft.</p>
 <p>And for those with a specific vision — a motif that lives in your imagination, a palette that speaks to your style, a pattern that is entirely your own — we offer fully customised multiblock print designs, developed collaboratively with our artisan team.</p>
 <hr>
-<p><strong>Giving Mul Chanderi a New Definition</strong></p>
+<h2>Giving Mul Chanderi a New Definition</h2>
 <p>Trends come and go. But fabrics that are made with love, with craft, and with care — they linger. They become part of the wardrobe and, eventually, part of the story.</p>
 <p>Mul Chanderi is trending today not because of marketing, but because it is genuinely extraordinary. And at Fabloom, we believe that the best thing we can do with a fabric this special is honour it — with the right craft, the right colour, and the right intention.</p>
 <p>Multiblock printing on Mul Chanderi is not just a product line for us. It is our belief, made visible. It is what happens when artisan heritage meets a fabric&#8217;s natural grace — and both are allowed to shine.</p>
@@ -276,10 +276,10 @@ HTML,
 <p>At The Fabloom, we decided to change that entirely. We are not just curators — we are creators. By bringing in-house <strong>hand brush work</strong> into the heart of our studio, we have unlocked a level of personalisation and artistic depth that mass-produced fashion simply cannot match.</p>
 <p>Here is why our hand brush work is nothing short of a revolution for your wardrobe.</p>
 <hr>
-<h3><strong>What is Hand Brush Work? (And Why It&#8217;s a Big Deal)</strong></h3>
+<h2>What is Hand Brush Work? (And Why It&#8217;s a Big Deal)</h2>
 <p>Hand brush work is exactly what it sounds like — and yet, it is so much more than the words suggest. Unlike printed textiles that are processed through machines, hand brush work is the art of applying colour, pattern, and expression directly onto fabric using a brush, guided entirely by a skilled human hand.</p>
 <p>Think of it as painting — but the canvas is your saree, your suit, your fabric. Every stroke carries with it the warmth of intention, the precision of craft, and the irreplaceable quality of something made by a person, not a program.</p>
-<p><strong>The Benefits at a Glance:</strong></p>
+<h3>The Benefits at a Glance:</h3>
 <ul>
 <li><strong>Infinite Artistic Expression:</strong> From soft watercolour washes to bold, graphic strokes — hand brush work can do it all, in any colour, any scale, any mood.</li>
 <li><strong>Intricate, One-of-a-Kind Detail:</strong> No two hand-brushed pieces are identical. The slight variation in each stroke is not an imperfection — it is the signature.</li>
@@ -287,21 +287,21 @@ HTML,
 <li><strong>Sustainable by Nature:</strong> Hand brush work uses only what is needed — no mass dyeing vats, no excess chemical runoff. Just skill, colour, and cloth.</li>
 </ul>
 <hr>
-<h3><strong>Why &#8220;In-House&#8221; Hand Brush Work Changes Everything for You</strong></h3>
+<h2>Why &#8220;In-House&#8221; Hand Brush Work Changes Everything for You</h2>
 <p>Most brands outsource their embellishment and surface decoration to large factories, where your fabric is one of thousands moving through an assembly line. At The Fabloom, our hand brush work happens inside our own studio, under the watchful eye of our artisans — and that changes everything.</p>
-<p><strong>1. Total Design Customisation</strong></p>
+<h3>1. Total Design Customisation</h3>
 <p>Have a vision for a particular floral motif brushed in dusty rose and gold? Or perhaps an abstract wash of indigo fading into ivory along the border of your saree? Because our artisans work in-house, we can respond to your ideas in real time — adjusting the palette, the scale, the placement — until the design feels completely, unmistakably yours. We do not hand you a catalogue. We build your vision from scratch.</p>
-<p><strong>2. Unmatched Quality at Every Stroke</strong></p>
+<h3>2. Unmatched Quality at Every Stroke</h3>
 <p>When hand brush work happens under our roof, we see every inch of fabric as it takes shape. If a tone is not vibrant enough, if a gradient needs softening, if a line needs sharpening — we address it immediately. This level of direct oversight ensures that every piece that leaves The Fabloom carries a standard of quality that is visible, tangible, and lasting.</p>
-<p><strong>3. Agility Without Waste</strong></p>
+<h3>3. Agility Without Waste</h3>
 <p>In-house hand brush work means we are not locked into bulk production. We do not need to prepare hundreds of metres of a single design hoping it finds its audience. We create on demand, responding to what you need, when you need it. This is fashion that is both responsive and responsible — less waste, more meaning.</p>
 <hr>
-<h3><strong>The Fabloom Experience — Crafting Your Signature Look</strong></h3>
+<h2>The Fabloom Experience — Crafting Your Signature Look</h2>
 <p>We believe your clothes should tell your story. Our in-house hand brush work studio is the bridge between your imagination and your wardrobe reality.</p>
 <p>Whether it is a hand-brushed dupatta with a personalised motif, a saree border brought to life with fluid brushstrokes, a suit length painted with a design you sketched on paper — our artisans and our process exist to make that possible. No more mass-produced silhouettes. No more <em>almost right</em>. Just pure, personal, artistic expression — worn by you, made for you.</p>
 <p><em>&#8220;Hand brush work is not just colour on cloth. It is the conversation between an artisan&#8217;s hand and your imagination — and what emerges is always one of a kind.&#8221;</em> — The Fabloom</p>
 <hr>
-<h3><strong>Ready to Wear Something That is Truly Yours?</strong></h3>
+<h2>Ready to Wear Something That is Truly Yours?</h2>
 <p>At The Fabloom, we are constantly pushing the boundaries of what is possible in textile craft. Our in-house hand brush work is not a feature — it is our philosophy. It is how we believe fashion should be made: slowly, intentionally, and always with the person wearing it in mind.</p>
 <p>Come and tell us your vision. We will put it on fabric.</p>
 </section></p>
@@ -330,13 +330,13 @@ HTML,
 <section><p>In a world of fast fashion and synthetic dyes, there is something profoundly beautiful about a fabric that breathes, tells a story, and respects the earth. At <b>Fabloom</b>, we are returning to the roots of Indian textile heritage, blending the ethereal lightness of <b>Pure Kota Doria</b> with the intricate precision of sustainable craftsmanship.</p>
 <p>Whether you are a connoisseur of hand-block prints or a designer looking for your next masterpiece, here is why our latest collection is redefining slow fashion.</p>
 <hr>
-<h3>The Fabric of Dreams: Pure Kota Doria</h3>
+<h2>The Fabric of Dreams: Pure Kota Doria</h2>
 <p>Originating from the heart of Rajasthan, <b>Kota Doria</b> is famous for its distinctive <i>khat</i> (square) patterns. It’s a delicate blend of silk and cotton that results in a fabric so lightweight it feels like a second skin.</p>
 <p>At Fabloom, we source only the finest <b>Pure Kota Doria</b>, ensuring that the &#8220;square&#8221; weave is crisp, the texture is airy, and the drape is nothing short of regal.</p>
 <hr>
-<h3>Our Signature Process: Chemical-Free Dye &amp; Color Discharge</h3>
+<h2>Our Signature Process: Chemical-Free Dye &amp; Color Discharge</h2>
 <p>We believe that what you wear should be as kind to your skin as it is to the environment. That’s why our in-house production unit focuses on <b>Chemical-Free Dyeing</b>.</p>
-<p><b>What makes our process special?</b></p>
+<h3>What makes our process special?</h3>
 <ul>
 <li>
 <p><b>Eco-Friendly Pigments:</b> We avoid harsh toxins, ensuring the fabric remains soft and hypoallergenic.</p>
@@ -349,11 +349,11 @@ HTML,
 </li>
 </ul>
 <hr>
-<h3>Masterful Placement: The Fabloom Skill</h3>
+<h2>Masterful Placement: The Fabloom Skill</h2>
 <p>A block print is only as good as the hand that guides it. Our artisans are masters of <b>Block Print Placement</b>. Unlike mass-produced fabrics where patterns are repetitive and mechanical, we treat every piece of Kota Doria as a canvas.</p>
 <p>Our in-house skill set allows us to execute complex layouts—from traditional motifs to modern geometric abstractions—with surgical precision. It’s this attention to detail that has made us a trusted partner for <b>leading fashion designers</b> across the country.</p>
 <hr>
-<h3>From Yardage to Wardrobe: Customization at its Best</h3>
+<h2>From Yardage to Wardrobe: Customization at its Best</h2>
 <p>We don’t just sell fabric; we provide a foundation for your creativity. Our Pure Kota Doria range is available for full customization:</p>
 <table>
 <thead>
@@ -378,7 +378,7 @@ HTML,
 </tbody>
 </table>
 <hr>
-<h3>Why Choose Fabloom?</h3>
+<h2>Why Choose Fabloom?</h2>
 <p>When you choose Fabloom, you aren&#8217;t just buying a garment; you are supporting a legacy of Indian craftsmanship.</p>
 <ul>
 <li>
@@ -392,7 +392,7 @@ HTML,
 </li>
 </ul>
 <hr>
-<h3>Experience the Fabloom Touch</h3>
+<h2>Experience the Fabloom Touch</h2>
 <p>Elevate your wardrobe with the sheer elegance of Kota Doria and the soulful touch of hand-block prints. Explore our latest collection of chemical-free, discharge-printed fabrics today and feel the difference of true purity.</p>
 </section></p>
 HTML,
@@ -419,12 +419,12 @@ HTML,
         'body' => <<<'HTML'
 <section><p>Block printing is one of the oldest and most cherished textile traditions in India. Known for its intricate designs and timeless appeal, this craft is not just about stamping patterns on fabric—it’s a journey that goes through many careful phases before a masterpiece is created.</p>
 <p>Whether it’s delicate silk, graceful Chanderi, or other fine fabrics, block printing transforms simple cloth into wearable art. Each design carries history, patience, and the skilled touch of artisans who have dedicated their lives to preserving this heritage.</p>
-<h3>The Role of the Steam Process in Block Printing</h3>
+<h2>The Role of the Steam Process in Block Printing</h2>
 <p>One of the most crucial stages in block printing, especially in discharge or fancy block prints, is the steam process. This step ensures that the colors and patterns not only appear vivid but also stay intact for years.</p>
 <p>The steaming takes about <strong>4–5 hours</strong>, during which the fabrics—saris, suits, dupattas—are carefully treated. After steaming, the magic unfolds. The fabric is opened, revealing prints that are sharp, vibrant, and long-lasting. It’s in this moment that the true beauty of block printing comes alive.</p>
-<h3>A Skill That Demands Mastery</h3>
+<h2>A Skill That Demands Mastery</h2>
 <p>Perfecting the steam process requires a rare combination of precision and expertise. Too much or too little heat, and the print may lose its charm. It takes generations of practice to master this delicate balance, ensuring every motif is clear and every color remains rich.</p>
-<h3>Fabloom’s Dedication to Craft</h3>
+<h2>Fabloom’s Dedication to Craft</h2>
 <p>At <strong>Fabloom</strong>, our team of artisans brings unmatched skill to every step of the block printing process. From preparing the fabric to steaming it with care, we take pride in delivering block-printed pieces that carry both tradition and elegance. Our prints are celebrated across India for their lasting quality and authentic craftsmanship.</p>
 <p>Block printing is not just a process—it’s an art form that connects the past with the present. And through dedication, patience, and the artistry of steaming, Fabloom continues to keep this timeless tradition alive.</p>
 </section></p>
@@ -520,17 +520,17 @@ HTML,
         'published' => true,
         'body' => <<<'HTML'
 <section><p>In the heart of Bihar’s silk city, Bhagalpur, stands a name that has quietly but consistently upheld the legacy of Indian handcrafts—Fabloom. For over four decades, this homegrown brand has been more than just a textile house; it has been a story of passion, persistence, and progress.</p>
-<h3>40 Years and Still Blooming</h3>
+<h2>40 Years and Still Blooming</h2>
 <p>Fabloom began its journey nearly 40 years ago with a simple vision: to preserve the age-old block printing techniques while adapting them for modern sensibilities. What started as a small workshop has today evolved into a trusted name for authentic, handcrafted textiles—yet it has never lost its roots. Every piece still carries the warmth of human hands, the care of generations-old skills, and the trust of ethical craft.</p>
-<h3>In-House Customised Block Printing</h3>
+<h2>In-House Customised Block Printing</h2>
 <p>One of Fabloom’s proudest achievements is its in-house block print department. Unlike many labels that outsource, Fabloom ensures every print is created under its own roof, where quality, creativity, and authenticity are never compromised. This also opens doors for customised block print orders—a service that gives designers, boutiques, and conscious consumers the chance to co-create fabrics that are truly unique.</p>
 <p>Imagine a fabric where the design, color, and feel are tailored not just for fashion, but for your story—that’s what Fabloom offers.</p>
-<h3>Innovation Meets Tradition: Malai Chanderi Block Print</h3>
+<h2>Innovation Meets Tradition: Malai Chanderi Block Print</h2>
 <p>Innovation has always walked hand in hand with tradition at Fabloom. Recently, the brand introduced an exciting new process: Malai Chanderi block print with azo-free dye cum block print technique.</p>
 <p>Malai Chanderi—a fabric known for its softness and natural sheen—when paired with eco-friendly azo-free dyes, brings out a stunning blend of elegance and sustainability. The prints are vibrant yet gentle, modern yet rooted, making them a perfect fit for contemporary wardrobes that care about both style and the planet.</p>
-<p>A Brand That Listens, Adapts, and Creates</p>
+<h2>A Brand That Listens, Adapts, and Creates</h2>
 <p>Fabloom is more than just textiles—it’s about relationships. Over the years, it has become a bridge between artisans and wearers, between timeless crafts and evolving trends. Whether it’s curating exclusive designs for designers across India or giving a personalized touch to customer requests, Fabloom thrives on listening, adapting, and creating.</p>
-<h3>Looking Ahead</h3>
+<h2>Looking Ahead</h2>
 <p>As Fabloom steps into its next chapter, it continues to embody Bhagalpur’s spirit: resilient, artistic, and endlessly evolving. For those who love fabrics that tell a story—of soil, of hands, of heritage—Fabloom remains a name you can always trust.</p>
 </section><span><span><span>by</span><span><a href="https://www.thefabloom.com/author/admin/">Fabloom</a></span></span><span>/</span><span><span>25/08/2025</span></span><span>/</span><span><span>in</span><span><a href="https://www.thefabloom.com/category/linen-print/">Linen Print</a></span></span></span>
 HTML,
