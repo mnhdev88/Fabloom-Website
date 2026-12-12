@@ -11,6 +11,8 @@ return [
     [
         'slug' => 'handwoven-desi-tussar-silk-saree-zari-work',
         'title' => 'Hand Woven Desi Tussar Silk Saree with Golden Zari — Two Months on the Loom',
+        'seo_title' => 'Hand Woven Desi Tussar Silk Saree with Zari | Fabloom',
+        'meta_desc' => 'A hand woven desi Tussar silk saree with golden zari takes 2 months to weave, by master weavers with 40+ years at the loom. Order from Fabloom, Bhagalpur.',
         'date' => '2026-12-12',
         'display' => '12 December 2026',
         'image' => 'handwoven-desi-tussar-silk-zari-saree.webp',
@@ -18,19 +20,19 @@ return [
         'excerpt' => 'A hand woven desi Tussar silk saree with golden zari motifs takes two months to complete, woven by master weavers who have given 40+ years to the loom. The story of a heritage craft that few can still weave.',
         'published' => true,
         'body' => <<<'HTML'
-<section><p><strong>A Saree That Takes a Season to Make</strong></p>
+<section><h2>A Saree That Takes a Season to Make</h2>
 <p>Some sarees are made in a day. This one takes two months.</p>
 <p>The hand woven desi Tussar silk saree is one of the oldest and most demanding weaves in the Bhagalpur tradition. Natural Tussar silk with its soft, golden-beige sheen forms the ground, and over it, thread by thread, the weaver builds a pattern in golden zari. Nothing is printed and nothing is stitched on afterwards: every motif you see is woven into the cloth on the handloom.</p>
 <hr>
-<p><strong>What Makes It Desi Tussar</strong></p>
+<h2>What Makes It Desi Tussar</h2>
 <p>Tussar silk comes from wild silkworms, and its yarn carries a natural, uneven texture that no machine-made silk can imitate. Desi Tussar is the traditional, indigenous form of this silk: slightly slubbed, matt-gold in tone, light to wear and warm to the touch. Hold it to the light and you can see the fine irregular lines of the yarn running through the fabric. That texture is the signature of the real thing.</p>
 <hr>
-<p><strong>Golden Zari, Woven In</strong></p>
+<h2>Golden Zari, Woven In</h2>
 <img src="/assets/images/blog/handwoven-desi-tussar-silk-zari-saree.webp" alt="Ivory hand woven desi Tussar silk saree with woven golden zari diamond motifs and a stepped zari border" width="900" height="1600" loading="lazy" decoding="async">
 <p>The saree above shows how the design is built. Small golden zari diamonds are scattered across the body, each one a lattice of tiny woven squares. Towards the pallu and border they grow larger and denser, and the border itself steps up in a band of zari that frames the whole saree.</p>
 <p>Weaving zari by hand is premium, skilled work. For every motif the weaver has to lift the right threads, carry the zari across exactly the right number of warp ends, and keep the tension even so the silk does not pucker around the metal thread. One mistake shows in every motif that follows. That is why the pattern looks crisp and evenly spaced: it is the result of thousands of careful decisions made at the loom.</p>
 <hr>
-<p><strong>Two Months for One Saree</strong></p>
+<h2>Two Months for One Saree</h2>
 <p>One saree of this kind takes around <strong>two months</strong> to complete. The time goes into:</p>
 <ul>
 <li><strong>Preparing the yarn</strong> — readying the Tussar silk and setting the warp on the loom.</li>
@@ -40,12 +42,13 @@ return [
 </ul>
 <p>There is no shortcut. A handloom moves only as fast as the weaver&#8217;s hands and eyes allow, and a zari saree asks for both at full attention.</p>
 <hr>
-<p><strong>A Heritage Weave Few Can Still Make</strong></p>
+<h2>A Heritage Weave Few Can Still Make</h2>
 <p>This is old heritage work, and it is not something any weaver can take on. It needs an expert weaver: someone who has given their life to the craft, often with <strong>more than 40 years</strong> at the loom. These master weavers carry techniques that were passed down by hand, not written in any book, and they know by feel how Tussar silk and zari behave together.</p>
 <p>Every saree they finish keeps that knowledge alive. Choosing a hand woven Tussar zari saree supports the weavers who still practise it, and helps keep a heritage weave from disappearing.</p>
+<p>To learn more about the city where this tradition lives, read <a href="/blog/bhagalpur-the-silk-city-a-journey-of-tussar-silk-fablooms-heritage-handwoven-sarees">Bhagalpur – The Silk City: A Journey of Tussar Silk</a>, or see <a href="/about">how Fabloom began in Bhagalpur</a>.</p>
 <hr>
-<p><strong>Order from Fabloom</strong></p>
-<p>Fabloom works directly with master weavers in Bhagalpur, the Silk City of India. We take orders for hand woven desi Tussar silk sarees with zari work for:</p>
+<h2>Order from Fabloom</h2>
+<p>Fabloom works directly with master weavers in Bhagalpur, the Silk City of India. Browse our <a href="/bhagalpur-silk/tussar-silk-sarees">desi Tussar silk sarees</a>, the <a href="/bhagalpur-silk/tussar-silk-fabric">desi Tussar silk fabric</a> they are woven from, or the full <a href="/bhagalpur-silk">Bhagalpur silk collection</a>. We take orders for hand woven desi Tussar silk sarees with zari work for:</p>
 <ul>
 <li>Individual buyers looking for an heirloom saree</li>
 <li>Boutiques, designers and retailers</li>
@@ -82,16 +85,16 @@ HTML,
         'excerpt' => 'How Fabloom&#8217;s own artisans in Bhagalpur and Noida hand embroider chikankari — from the blue-printed design on the hoop to finished sarees, suits and fabric, for retail, bulk and trade orders.',
         'published' => true,
         'body' => <<<'HTML'
-<section><p><strong>White Thread, Endless Patience</strong></p>
+<section><h2>White Thread, Endless Patience</h2>
 <p>Some crafts announce themselves. Chikankari whispers. White thread on pale cloth, flowers that seem to rise out of the weave, tiny knots clustered like seeds, and here and there a window of open mesh where light passes straight through. It is a craft you notice the second time you look — and then cannot stop looking at.</p>
 <p>Chikankari, or chikan work, is the delicate hand embroidery long associated with Lucknow. At Fabloom, it is done in house, by our own artisans at our units in Bhagalpur and Noida, on fabrics we know from the loom up.</p>
 <hr>
-<p><strong>It Begins with a Blue Line</strong></p>
+<h2>It Begins with a Blue Line</h2>
 <img src="/assets/images/blog/chikankari-work-in-progress-hoop.webp" alt="Chikankari in progress on an embroidery hoop, with the design printed in blue and white stitches being worked over it" width="619" height="1100" loading="lazy" decoding="async">
 <p>Every chikankari piece starts with the design printed onto the fabric in a washable blue. This is the artisan&#8217;s map: paisleys, creepers, leaves and little sprays of buds, all waiting to be filled in.</p>
 <p>The fabric is then stretched tight in a hoop, and the work begins — one motif at a time, one stitch at a time. In the photograph above you can see the craft half-way: a chain of stitches tracing the outline of a paisley, padded leaves sitting proud of the cloth, and clusters of knots forming flower buds, while the rest of the design still waits in blue. Once the embroidery is complete, the fabric is washed, the blue disappears, and only the white thread remains.</p>
 <hr>
-<p><strong>The Stitches That Make Chikankari</strong></p>
+<h2>The Stitches That Make Chikankari</h2>
 <p>Chikankari is not one stitch but a whole vocabulary of them. A single piece may combine:</p>
 <ul>
 <li><strong>Phanda and murri</strong> — tiny raised knots, gathered into clusters that read as buds, berries and flower centres.</li>
@@ -103,15 +106,15 @@ HTML,
 <img src="/assets/images/blog/chikankari-jaali-close-up-linen.webp" alt="Close-up of white chikankari embroidery with jaali openwork, raised knots and padded leaves beside a gold zari border" width="825" height="1100" loading="lazy" decoding="async">
 <p>Look closely at a finished piece and you will find all of them working together: jaali windows framed by chains of stitches, leaves fanning out around them, and knots scattered between like dew. Tone-on-tone white keeps the effect quiet and elegant — the texture does the talking.</p>
 <hr>
-<p><strong>Why Hand Embroidery Still Matters</strong></p>
+<h2>Why Hand Embroidery Still Matters</h2>
 <p>Machine embroidery can copy the outline of a chikankari design, but not its depth. Hand stitches sit at slightly different heights, knots catch the light differently, and the jaali is shaped by fingers rather than needles on a frame. The result is softer, richer and unmistakably human — and it lasts, because every stitch is secured by hand.</p>
 <p>It is also why chikankari takes time. A heavily worked saree or dupatta can carry many thousands of stitches. We think that time is the point.</p>
 <hr>
-<p><strong>The Right Fabric for the Work</strong></p>
+<h2>The Right Fabric for the Work</h2>
 <p>Chikankari shines on light, fine fabrics where the thread and the cloth can play off each other. Because Fabloom weaves, dyes and finishes its own fabrics, our artisans embroider on cloth we know intimately — linen, Chanderi, mul, Kota Doria and silk — and pair the work with woven zari or tissue borders, dyed grounds and hand-finished pallus.</p>
 <p>The blush saree at the top of this article shows how far the craft can go: scattered floral butis across the body, a creeper running along the border, and a pallu blooming with bouquets of white flowers — all embroidered by hand.</p>
 <hr>
-<p><strong>Retail, Bulk &amp; Trade Orders</strong></p>
+<h2>Retail, Bulk &amp; Trade Orders</h2>
 <p>Fabloom&#8217;s chikankari is available as:</p>
 <ul>
 <li>Sarees</li>

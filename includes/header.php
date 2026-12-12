@@ -32,7 +32,7 @@ $page_schema   = $page_schema   ?? '';
   <link rel="canonical" href="<?= h($page_canonical) ?>">
 
   <!-- Open Graph / Twitter -->
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="<?= h($page_og_type ?? 'website') ?>">
   <meta property="og:title" content="<?= h($page_title) ?>">
   <meta property="og:description" content="<?= h($page_desc) ?>">
   <meta property="og:url" content="<?= h($page_canonical) ?>">

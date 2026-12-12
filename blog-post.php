@@ -24,8 +24,11 @@ $others        = array_values(array_filter($posts, fn($p) => $p['published'] && 
 $sidebar_posts = array_slice($others, 0, 3);
 $related       = array_slice($others, 0, 3);
 
-$page_title     = $post['title'] . ' | Fabloom Journal';
-$page_desc      = $post['excerpt'];
+// Search titles stay near 60 characters and descriptions near 155, so
+// Google shows them whole; a post can set shorter seo_title / meta_desc.
+$page_title     = $post['seo_title'] ?? ($post['title'] . ' | Fabloom Journal');
+$page_desc      = $post['meta_desc'] ?? $post['excerpt'];
+$page_og_type   = 'article';
 $page_canonical = SITE_URL . '/blog/' . $post['slug'];
 $page_og_image  = SITE_URL . '/assets/images/blog/' . $post['image'];
 
