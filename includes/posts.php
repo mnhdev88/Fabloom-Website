@@ -9,6 +9,70 @@
 
 return [
     [
+        'slug' => 'handwoven-desi-tussar-silk-saree-zari-work',
+        'title' => 'Hand Woven Desi Tussar Silk Saree with Golden Zari — Two Months on the Loom',
+        'date' => '2026-12-12',
+        'display' => '12 December 2026',
+        'image' => 'handwoven-desi-tussar-silk-zari-saree.webp',
+        'read' => '4 min read',
+        'excerpt' => 'A hand woven desi Tussar silk saree with golden zari motifs takes two months to complete, woven by master weavers who have given 40+ years to the loom. The story of a heritage craft that few can still weave.',
+        'published' => true,
+        'body' => <<<'HTML'
+<section><p><strong>A Saree That Takes a Season to Make</strong></p>
+<p>Some sarees are made in a day. This one takes two months.</p>
+<p>The hand woven desi Tussar silk saree is one of the oldest and most demanding weaves in the Bhagalpur tradition. Natural Tussar silk with its soft, golden-beige sheen forms the ground, and over it, thread by thread, the weaver builds a pattern in golden zari. Nothing is printed and nothing is stitched on afterwards: every motif you see is woven into the cloth on the handloom.</p>
+<hr>
+<p><strong>What Makes It Desi Tussar</strong></p>
+<p>Tussar silk comes from wild silkworms, and its yarn carries a natural, uneven texture that no machine-made silk can imitate. Desi Tussar is the traditional, indigenous form of this silk: slightly slubbed, matt-gold in tone, light to wear and warm to the touch. Hold it to the light and you can see the fine irregular lines of the yarn running through the fabric. That texture is the signature of the real thing.</p>
+<hr>
+<p><strong>Golden Zari, Woven In</strong></p>
+<img src="/assets/images/blog/handwoven-desi-tussar-silk-zari-saree.webp" alt="Ivory hand woven desi Tussar silk saree with woven golden zari diamond motifs and a stepped zari border" width="900" height="1600" loading="lazy" decoding="async">
+<p>The saree above shows how the design is built. Small golden zari diamonds are scattered across the body, each one a lattice of tiny woven squares. Towards the pallu and border they grow larger and denser, and the border itself steps up in a band of zari that frames the whole saree.</p>
+<p>Weaving zari by hand is premium, skilled work. For every motif the weaver has to lift the right threads, carry the zari across exactly the right number of warp ends, and keep the tension even so the silk does not pucker around the metal thread. One mistake shows in every motif that follows. That is why the pattern looks crisp and evenly spaced: it is the result of thousands of careful decisions made at the loom.</p>
+<hr>
+<p><strong>Two Months for One Saree</strong></p>
+<p>One saree of this kind takes around <strong>two months</strong> to complete. The time goes into:</p>
+<ul>
+<li><strong>Preparing the yarn</strong> — readying the Tussar silk and setting the warp on the loom.</li>
+<li><strong>Setting the design</strong> — planning where each zari motif and border sits before weaving begins.</li>
+<li><strong>Weaving line by line</strong> — the body, the scattered motifs, the border and the pallu, all woven by hand, a few centimetres a day.</li>
+<li><strong>Finishing</strong> — checking every motif and finishing the saree by hand.</li>
+</ul>
+<p>There is no shortcut. A handloom moves only as fast as the weaver&#8217;s hands and eyes allow, and a zari saree asks for both at full attention.</p>
+<hr>
+<p><strong>A Heritage Weave Few Can Still Make</strong></p>
+<p>This is old heritage work, and it is not something any weaver can take on. It needs an expert weaver: someone who has given their life to the craft, often with <strong>more than 40 years</strong> at the loom. These master weavers carry techniques that were passed down by hand, not written in any book, and they know by feel how Tussar silk and zari behave together.</p>
+<p>Every saree they finish keeps that knowledge alive. Choosing a hand woven Tussar zari saree supports the weavers who still practise it, and helps keep a heritage weave from disappearing.</p>
+<hr>
+<p><strong>Order from Fabloom</strong></p>
+<p>Fabloom works directly with master weavers in Bhagalpur, the Silk City of India. We take orders for hand woven desi Tussar silk sarees with zari work for:</p>
+<ul>
+<li>Individual buyers looking for an heirloom saree</li>
+<li>Boutiques, designers and retailers</li>
+<li>Bulk and trade orders</li>
+<li>Customised colours and zari designs</li>
+</ul>
+<p>Because each saree takes about two months on the loom, please enquire early for weddings, festivals and trade collections.</p>
+<p><em>&#8220;You cannot hurry a Tussar zari saree. Two months of a master weaver&#8217;s life go into every one, and you can see it in every motif.&#8221;</em> — Fabloom</p>
+<p>👉<a href="https://www.thefabloom.com/contact/"> Enquire about hand woven Tussar silk zari sarees at <strong>thefabloom.com</strong></a></p>
+</section>
+HTML,
+        'faqs' => [
+            ['q' => 'What is desi Tussar silk?',
+             'a' => 'Desi Tussar is the traditional, indigenous form of Tussar silk, which comes from wild silkworms. It has a natural golden-beige sheen, a slightly slubbed texture and is light and warm to wear.'],
+            ['q' => 'How long does it take to weave a hand woven Tussar zari saree?',
+             'a' => 'A hand woven desi Tussar silk saree with zari work takes around two months to complete, because every zari motif, the border and the pallu are woven by hand on the loom.'],
+            ['q' => 'Is the zari on the saree woven or embroidered?',
+             'a' => 'The zari is woven into the saree on the handloom while the fabric is being made. It is not printed or embroidered on afterwards.'],
+            ['q' => 'Who weaves these sarees?',
+             'a' => 'They are woven by expert master weavers, many with more than 40 years of weaving experience. It is heritage work that needs years of skill, and few weavers can still make it.'],
+            ['q' => 'Does Fabloom take bulk or custom orders for Tussar zari sarees?',
+             'a' => 'Yes. Fabloom takes individual, bulk and trade orders, and can work on customised colours and zari designs. As each saree takes about two months, it is best to enquire early through the contact page.'],
+            ['q' => 'How should a Tussar silk zari saree be cared for?',
+             'a' => 'Dry clean only. Store it folded in a soft cotton or muslin cloth, away from damp and direct sunlight, and refold it every few months so the zari does not crease in the same place.'],
+        ],
+    ],
+    [
         'slug' => 'chikankari-hand-embroidery-made-in-house',
         'title' => 'Chikankari, Stitch by Stitch — Hand Embroidery Made In House at Fabloom',
         'date' => '2026-12-06',
