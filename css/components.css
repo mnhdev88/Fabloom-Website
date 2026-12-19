@@ -822,6 +822,9 @@
 .article-body a:hover { color: var(--clr-red); }
 .article-body ul, .article-body ol { margin: 0 0 var(--sp-5) var(--sp-6); }
 .article-body li { margin-bottom: var(--sp-2); }
+.article-body table { width: 100%; border-collapse: collapse; margin-bottom: var(--sp-5); font-size: 0.95em; line-height: 1.5; }
+.article-body th, .article-body td { padding: var(--sp-3) var(--sp-2); text-align: left; vertical-align: top; border-bottom: 1px solid var(--clr-border); }
+.article-body th { color: var(--clr-text-primary); font-weight: 600; }
 
 /* Never upscale. One of these sources is 182px wide and was being stretched
    to 868px — a 4.8x blow-up. width:auto lets each image sit at its own size,

@@ -9,6 +9,129 @@
 
 return [
     [
+        'slug' => 'handloom-linen-shirt-fabric-guide',
+        'title' => 'Handloom Linen Shirt Fabric: How to Choose the Right One',
+        'seo_title' => 'Handloom Linen Shirt Fabric: A Buying Guide | Fabloom',
+        'meta_desc' => 'How to choose handloom linen shirt fabric: weave, yarn count, colour, shrinkage and swatch checks, with advice from Fabloom, linen weavers in Bhagalpur.',
+        'date' => '2026-12-19',
+        'display' => '19 December 2026',
+        'image' => 'handloom-linen-shirt-fabric.webp',
+        'read' => '4 min read',
+        'excerpt' => 'Handloom linen makes a cool, textured shirt, but not every linen suits shirting. A practical guide to weave, yarn count, shrinkage and swatch checks before you order.',
+        'published' => true,
+        'body' => <<<'HTML'
+<section><p>Handloom linen shirt fabric is linen woven by hand on a loom, in a weave close enough for shirting. It is breathable, has a natural slub and softens with washing. To choose well, check four things: the closeness of the weave, the yarn count, the colour and the shrinkage.</p>
+<h2>Why Handloom Linen Works for Shirts</h2>
+<p>Linen lets air through and absorbs moisture, so it stays comfortable in heat and humidity. Weaving it by hand adds small changes in texture from one length to the next. On a shirt, that gives a plain colour some depth without any print.</p>
+<p>It also creases. That is a property of the flax fibre, not a fault. If you need a crisp shirt all day, a linen cotton blend may suit you better.</p>
+<h2>Handloom, Power Loom or Linen Cotton?</h2>
+<table>
+<thead><tr><th scope="col">Fabric</th><th scope="col">Look and feel</th><th scope="col">Choose it for</th></tr></thead>
+<tbody>
+<tr><th scope="row">Handloom linen</th><td>Natural slub, slight variation</td><td>Relaxed shirts and small artisan collections</td></tr>
+<tr><th scope="row">Power loom linen</th><td>More even and uniform</td><td>Larger runs that need consistent pieces</td></tr>
+<tr><th scope="row">Linen cotton 60:40</th><td>Softer, creases less</td><td>Everyday shirts and uniforms</td></tr>
+</tbody>
+</table>
+<h2>What Yarn Count Is Best for Linen Shirts?</h2>
+<p>Linen yarn is measured in lea. A higher number means a finer yarn. In our <a href="/linen/pure-linen-fabric">pure linen fabric</a>, 60 lea has more body and suits casual shirts, while 80 lea is lighter and smoother for a dressier shirt. For hand woven linen, ask us which counts are available for your order.</p>
+<h2>Five Checks Before You Buy</h2>
+<ol>
+<li><strong>Hold it to the light.</strong> An open weave may look lovely but be too sheer for a shirt.</li>
+<li><strong>Crush it in your hand.</strong> This shows how the shirt will crease when worn.</li>
+<li><strong>Wash the swatch.</strong> Measure it before and after, so you can allow for shrinkage.</li>
+<li><strong>Pull gently across the weave.</strong> If the threads slide apart easily, the seams may be weak.</li>
+<li><strong>Check the colour in daylight.</strong> Hand woven cloth and dye lots both vary slightly.</li>
+</ol>
+<h2>How Much Fabric Does a Shirt Need?</h2>
+<p>It depends on the fabric width, shirt size, sleeve length and fit. Ask for the width first, then let your tailor or pattern maker confirm the length. For production, make one sample shirt from washed fabric before you cut the rest.</p>
+<h2>Washing and Ironing</h2>
+<p>Wash in cool water on a gentle cycle with a mild detergent, and do not use bleach. Dry in the shade. Iron while the shirt is slightly damp.</p>
+<h2>Order Handloom Linen from Bhagalpur</h2>
+<p>Fabloom weaves <a href="/linen/handwoven-linen-fabric">hand woven linen fabric</a> at its own unit in Bhagalpur, natural or dyed to your shade. The minimum is 50 metres per colour, so it suits boutiques, shirt makers and clothing brands more than a single shirt. Ask for a swatch before you place a bulk order.</p>
+<p>See the full <a href="/linen">Bhagalpur linen collection</a>, or read more about <a href="/blog/pure-hand-woven-khadi-linen-fabric">khadi linen</a>.</p>
+<p><a href="/enquiry"><strong>Ask for a handloom linen swatch and quotation</strong></a></p>
+</section>
+HTML,
+        'faqs' => [
+            ['q' => 'Is handloom linen good for shirts?',
+             'a' => 'Yes, if the weave is close enough. Handloom linen is breathable and textured, and softens with washing. Check a swatch against the light, because very open weaves can be too sheer for a shirt.'],
+            ['q' => 'Is 60 lea or 80 lea linen better for a shirt?',
+             'a' => 'Both work. 60 lea has more body and suits casual shirts. 80 lea uses a finer yarn, so it is lighter and smoother for a dressier look.'],
+            ['q' => 'Does linen shirt fabric shrink?',
+             'a' => 'Linen can shrink on its first wash. Wash the fabric before cutting, or ask for a washed finish.'],
+            ['q' => 'What is the minimum order for handloom linen from Fabloom?',
+             'a' => 'The minimum is 50 metres per colour. Ask for a swatch first to check the weave, shade and feel.'],
+        ],
+    ],
+    [
+        'slug' => 'embroidered-linen-blend-fabric-yarn-dyed-stripes',
+        'title' => 'Embroidered Linen Blend Fabric — Yarn Dyed Stripes, In-House Embroidery',
+        'seo_title' => 'Embroidered Linen Blend Fabric, Yarn Dyed Stripe | Fabloom',
+        'meta_desc' => 'See how yarn dyed self stripes and in-house floral embroidery turn a linen blend fabric into a finished tunic. Enquire with Fabloom for bulk orders.',
+        'date' => '2026-12-19',
+        'display' => '19 December 2026',
+        'image' => 'embroidered-linen-blend-yarn-dyed-stripe-close-up.webp',
+        'read' => '3 min read',
+        'excerpt' => 'A dusty pink linen blend with yarn dyed self stripes, finished with floral embroidery made in house at Fabloom. A close look at the fabric, the embroidery and how the two work together.',
+        'published' => true,
+        'body' => <<<'HTML'
+<section><p>Embroidered linen blend fabric brings together two crafts: the weaving of the cloth and the needlework on top of it. In this piece from Fabloom, the base is a dusty pink linen blend with fine white yarn dyed stripes. Over it runs a garden of small flowers, leaves and butterflies, embroidered in house.</p>
+<h2>What Is a Yarn Dyed Stripe?</h2>
+<p>In a yarn dyed fabric, the yarn is coloured before it is woven. The stripe is then made on the loom, by placing yarns of different colours side by side. It is part of the cloth, not a print on its surface.</p>
+<table>
+<thead><tr><th scope="col">Type</th><th scope="col">When colour is added</th><th scope="col">How a stripe is made</th></tr></thead>
+<tbody>
+<tr><th scope="row">Yarn dyed</th><td>Before weaving</td><td>Woven in with coloured yarns</td></tr>
+<tr><th scope="row">Piece dyed</th><td>After weaving</td><td>Usually one solid colour, so a stripe needs another process</td></tr>
+<tr><th scope="row">Printed</th><td>After weaving</td><td>Printed on the surface</td></tr>
+</tbody>
+</table>
+<p>A quick check is to turn the fabric over. A yarn dyed stripe normally shows on both sides, while a printed stripe is often paler on the back.</p>
+<h2>The Self Stripe Concept</h2>
+<p>Here the stripe is the only pattern in the base cloth. Slim white lines run in groups down the dusty pink ground, with plain bands of colour between them. The lines give the garment length and order, and the soft two-colour palette leaves room for the embroidery to stand out.</p>
+<p>The linen character shows too: small irregular lines in the yarn and a relaxed, natural surface.</p>
+<h2>In-House Embroidery on Linen Blend</h2>
+<img src="/assets/images/blog/embroidered-linen-blend-yarn-dyed-stripe-close-up.webp" alt="Close-up of pink and white yarn dyed striped linen blend with embroidered flowers, sage leaves and butterflies on the sleeve and side" width="1066" height="1600" loading="lazy" decoding="async">
+<p>The embroidery is made in house at Fabloom. Look closely and you can see:</p>
+<ul>
+<li><strong>Flowers</strong> in ivory and rose pink</li>
+<li><strong>Leafy stems</strong> in sage green, tipped with mauve buds</li>
+<li><strong>Butterflies</strong> in ivory, resting around the edge of the flowers</li>
+<li><strong>Small single sprigs</strong> scattered over the open fabric</li>
+</ul>
+<p>The thread colours stay close to the pink of the cloth, so the work looks rich without looking heavy. The curving stems also cross the straight stripes, and that contrast is what makes the design feel fresh.</p>
+<h2>From Fabric to Finished Tunic</h2>
+<img src="/assets/images/blog/embroidered-linen-blend-striped-tunic-pink.webp" alt="Dusty pink striped linen blend tunic with a band collar, pearl-look buttons and floral embroidery on the sleeves, sides and hem, shown with cream trousers" width="1066" height="1600" loading="lazy" decoding="async">
+<p>On the finished tunic, the embroidery is placed where it shapes the garment: along the sides, around the sleeves and in a full border at the hem. The front stays mostly open, with a band collar, a V opening and a neat line of pearl-look buttons. Plain cream trousers keep the attention on the fabric.</p>
+<p>The same idea can work for kurtas, co-ord sets, shirts and dresses. For a quieter look, keep the embroidery to the sleeves or hem. For occasion wear, add the full border.</p>
+<h2>Caring for Embroidered Linen Blends</h2>
+<ul>
+<li>Follow the care label on the garment first. If you are unsure, choose dry cleaning.</li>
+<li>Do not wring or rub the embroidered areas.</li>
+<li>Iron on the reverse side, with a soft cloth between the iron and the embroidery.</li>
+<li>Dry in the shade to protect the colours.</li>
+</ul>
+<h2>Enquire About This Fabric</h2>
+<p>Boutiques, designers and garment brands can talk to us about stripe colours, embroidery placement and quantities. When you write, share your garment type, colour reference and the number of metres or pieces you need.</p>
+<p>You can also browse our <a href="/linen">linen collection</a> and <a href="/linen/linen-cotton-fabric">linen cotton fabric</a>, or read about our <a href="/blog/chikankari-hand-embroidery-made-in-house">in-house chikankari embroidery</a> and <a href="/blog/pure-hand-woven-khadi-linen-fabric">hand woven khadi linen</a>.</p>
+<p><a href="/enquiry"><strong>Send an enquiry about embroidered linen blend fabric</strong></a></p>
+</section>
+HTML,
+        'faqs' => [
+            ['q' => 'What is yarn dyed linen blend fabric?',
+             'a' => 'It is a fabric that combines linen with another fibre, woven from yarn that was coloured before weaving. Stripes and checks are formed on the loom by the coloured yarns, not printed afterwards.'],
+            ['q' => 'What is the difference between linen blend and pure linen?',
+             'a' => 'Pure linen is made only from flax fibre. A linen blend mixes linen with one or more other fibres, which can change its softness, drape, creasing and price. Ask for the exact composition before you order.'],
+            ['q' => 'Can linen blend fabric be embroidered?',
+             'a' => 'Yes. The piece in this article is a striped linen blend with floral embroidery on the sleeves, sides and hem, made in house at Fabloom.'],
+            ['q' => 'What can I make with embroidered striped linen blend fabric?',
+             'a' => 'It suits tunics, kurtas, shirts, dresses and co-ord sets. Embroidery can be kept to the sleeves and hem for daywear, or used as a fuller border for occasion wear.'],
+            ['q' => 'How do I enquire about custom or bulk orders?',
+             'a' => 'Use the enquiry page on thefabloom.com. Include the garment type, colours, embroidery placement and quantity so the team can advise on what is possible.'],
+        ],
+    ],
+    [
         'slug' => 'handwoven-desi-tussar-silk-saree-zari-work',
         'title' => 'Hand Woven Desi Tussar Silk Saree with Golden Zari — Two Months on the Loom',
         'seo_title' => 'Hand Woven Desi Tussar Silk Saree with Zari | Fabloom',

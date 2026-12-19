@@ -50,8 +50,8 @@ function catalogue_content(string $key): array
         // HUB: LINEN
         // ══════════════════════════════════════════════════════════
         'linen' => [
-            'title'   => 'Linen Fabric Manufacturer in India | Pure, Hand Woven & Linen Cotton | Fabloom',
-            'desc'    => 'Pure linen fabric in 60 and 80 lea, 60:40 linen cotton, hand woven linen, home furnishing linen, and linen sarees and dupattas, woven and dyed by Fabloom in Bhagalpur. From ' . $min . ' metres per colour.',
+            'title'   => 'Linen Fabric Manufacturer in Bhagalpur, India | Fabloom',
+            'desc'    => 'Bhagalpur linen direct from the maker: pure linen, handloom linen, linen cotton and furnishing linen, dyed to shade. From ' . $min . ' metres per colour. Ask for a swatch.',
             'kicker'  => 'The Linen Collection',
             'h1'      => 'Linen Fabrics',
             'tagline' => 'Pure linen, linen cotton and hand woven linen by the metre, and hand woven linen sarees and dupattas, from our own unit in Bhagalpur.',
@@ -72,6 +72,13 @@ function catalogue_content(string $key): array
                     'p' => [
                         'Pure linen is the coolest and most breathable of the natural fabrics, and the one that softens most with wear. Choose it by yarn count first: the higher the lea count, the finer and smoother the cloth. Our 60 lea suits shirting, kurtas and dresses, and 80 lea gives a lighter, finer fabric with more drape.',
                         'Where a softer hand, fewer creases or a keener price matter more than a 100% linen label, the 60:40 linen cotton blend is the practical choice. For texture and character, hand woven linen carries the natural slub of the handloom. For curtains, upholstery and cushions, furnishing linen is woven heavier so it hangs and wears well.',
+                    ],
+                ],
+                [
+                    'h' => 'Bhagalpur linen, direct from the weavers',
+                    'p' => [
+                        'Bhagalpur is best known for tussar silk, but its weavers work in linen too. Bhagalpur linen is linen cloth woven in and around the city, on handlooms and power looms, and it ranges from fine shirting to textured furnishing fabric.',
+                        'As a linen fabric supplier with its own unit in the city, Fabloom sells direct. You can ask which loom a quality is woven on, see a swatch, and agree the shade and finish with the people making it.',
                     ],
                 ],
                 [
@@ -96,6 +103,10 @@ function catalogue_content(string $key): array
             'uses' => ['Shirting and kurtas', 'Dresses and co-ord sets', 'Sarees and dupattas', 'Curtains and upholstery', 'Cushions and table linen', 'Export and private-label collections'],
             'care' => $linen_care,
             'faqs' => [
+                [
+                    'q' => 'What is Bhagalpur linen?',
+                    'a' => 'Bhagalpur linen is linen fabric woven in Bhagalpur, Bihar, a weaving city best known for tussar silk. It is made on both handlooms and power looms. Fabloom supplies it as pure linen, hand woven linen, linen cotton and heavier furnishing linen.',
+                ],
                 [
                     'q' => 'What is lea count in linen fabric?',
                     'a' => 'Lea count is the measure of linen yarn fineness: the number of 300-yard hanks of yarn that weigh one pound. The higher the lea, the finer the yarn, so 80 lea linen is finer, lighter and smoother than 60 lea linen. Fabloom weaves pure linen in 60 and 80 lea.',
@@ -301,7 +312,7 @@ function catalogue_content(string $key): array
             'kicker'  => 'Linen Fabrics',
             'h1'      => 'Pure Hand Woven Linen Fabric',
             'tagline' => 'Linen woven on the handloom, with the natural slub and character no power loom gives.',
-            'lead'    => 'Hand woven linen is pure linen woven on a handloom rather than a power loom, which gives the cloth a natural slub, a softer irregular texture and a character that varies slightly from length to length. Fabloom weaves it at its own unit in Bhagalpur and supplies it by the metre from ' . $woven_min . ', natural or dyed to shade.',
+            'lead'    => 'Hand woven linen, also called handloom linen, is pure linen woven on a handloom rather than a power loom, which gives the cloth a natural slub, a softer irregular texture and a character that varies slightly from length to length. Fabloom weaves it at its own unit in Bhagalpur and supplies it by the metre from ' . $woven_min . ', natural or dyed to shade.',
             'image'     => 'products/linen-khadi.webp',
             'image_alt' => 'Pure hand woven khadi linen fabric with a natural slub, from Fabloom',
             'specs'   => [
@@ -321,15 +332,25 @@ function catalogue_content(string $key): array
                     ],
                 ],
                 [
+                    'h' => 'Handloom linen for shirts and kurtas',
+                    'p' => [
+                        'Handloom linen makes a relaxed, breathable shirt with visible texture. For shirting, tell us you want a closer weave and ask for a swatch, then check the drape and how much light shows through before you confirm the quantity.',
+                    ],
+                ],
+                [
                     'h' => 'For artisan and slow-fashion collections',
                     'p' => [
                         'Designers use hand woven linen for kurtas, sarees, stoles, jackets and limited collections where the provenance of the cloth matters. It can be dyed, block printed or hand painted in house at Fabloom.',
                     ],
                 ],
             ],
-            'uses' => ['Kurtas and tunics', 'Sarees and stoles', 'Jackets and co-ord sets', 'Artisan and slow-fashion collections', 'Cushion covers', 'Export collections'],
+            'uses' => ['Shirts', 'Kurtas and tunics', 'Sarees and stoles', 'Jackets and co-ord sets', 'Artisan and slow-fashion collections', 'Cushion covers', 'Export collections'],
             'care' => $linen_care,
             'faqs' => [
+                [
+                    'q' => 'Is handloom linen the same as hand woven linen?',
+                    'a' => 'Yes. Both names describe linen woven by a weaver on a handloom. Khadi linen goes one step further: the yarn is hand spun as well as the cloth being hand woven.',
+                ],
                 [
                     'q' => 'What is the difference between hand woven and power loom linen?',
                     'a' => 'Hand woven linen is woven on a handloom by a weaver, which gives it a natural slub, slight irregularity and a softer texture. Power loom linen is woven by machine and is more uniform. Both are pure linen; the handloom adds character.',
