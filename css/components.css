@@ -750,6 +750,11 @@
   margin-bottom: var(--sp-12);
 }
 
+/* The photo fills its own grid column. With the 16/10 ratio kept, a card made
+   taller by its text also made the photo wider, so it ran under the text. */
+.blog-card--featured .blog-card__img { position: relative; aspect-ratio: auto; min-width: 0; }
+.blog-card--featured .blog-card__img img { position: absolute; inset: 0; }
+
 /* ── Article ── */
 .article-card {
   padding: clamp(var(--sp-5), 4vw, var(--sp-10));
