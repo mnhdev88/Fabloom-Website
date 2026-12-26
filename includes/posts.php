@@ -9,6 +9,151 @@
 
 return [
     [
+        'slug' => 'bhagalpur-handwoven-desi-tussar-silk-fabric',
+        'title' => 'Bhagalpur Hand Woven Desi Tussar Silk Fabric: History, Types and How to Identify It',
+        'seo_title' => 'Bhagalpur Desi Tussar Silk Fabric: History & Buying Guide',
+        'meta_desc' => 'What is Bhagalpur tussar silk? Its 100+ year history, GI status, desi tussar vs ghicha and matka, how to identify pure tussar, care and buying tips.',
+        'date' => '2026-12-26',
+        'display' => '26 December 2026',
+        'image' => 'handwoven-desi-tussar-silk-fabric-bhagalpur.webp',
+        'read' => '8 min read',
+        'excerpt' => 'Pure desi tussar silk fabric, hand woven in Bhagalpur, where tussar weaving goes back more than a century. Its history, how it differs from ghicha and matka, and how to identify the real thing.',
+        'published' => true,
+        'body' => <<<'HTML'
+<section><p><strong>Bhagalpur tussar silk</strong> is a wild silk hand woven in and around Bhagalpur, Bihar. Desi tussar silk fabric is woven from the yarn of the Indian tasar silkworm, a wild silkworm that feeds on forest trees. It has a natural golden-beige colour, a soft sheen and a slightly uneven texture. Weaving it is a trade more than a century old here.</p>
+<h2>Tussar Silk at a Glance</h2>
+<table>
+<tbody>
+<tr><th scope="row">Fibre</th><td>Wild (non-mulberry) silk</td></tr>
+<tr><th scope="row">Also called</th><td>Tasar, tussah, or kosa in Chhattisgarh</td></tr>
+<tr><th scope="row">Natural colour</th><td>Golden beige to light brown</td></tr>
+<tr><th scope="row">Texture</th><td>Slightly uneven, with a soft sheen</td></tr>
+<tr><th scope="row">Best for</th><td>Sarees, dupattas, kurtas, jackets and stoles</td></tr>
+<tr><th scope="row">Known weaving centre</th><td>Bhagalpur, Bihar</td></tr>
+</tbody>
+</table>
+<h2>Bhagalpur Silk History: More Than 100 Years of Tussar Weaving</h2>
+<p>Bhagalpur is known as the Silk City of India. According to <a href="https://en.wikipedia.org/wiki/Bhagalpur_sari" target="_blank" rel="noopener noreferrer">Wikipedia</a>, its tussar weaving industry is more than a century old, with about 30,000 handloom weavers working on some 25,000 looms. The same article traces the city&#8217;s silk sarees back about 200 years.</p>
+<p>Bhagalpur Silk Fabrics and Sarees is also a registered Geographical Indication (GI) in India. A GI links a product&#8217;s name to the place it comes from.</p>
+<p>Fabloom is one part of that longer story. We have worked in Bhagalpur for over 40 years, and we still weave desi tussar by hand at our own unit.</p>
+<h2>How Is Tussar Silk Made? From Forest to Loom</h2>
+<ol>
+<li><strong>Rearing:</strong> the silkworms feed outdoors on forest trees, mainly arjun, asan and sal. India&#8217;s tropical tasar comes largely from Jharkhand and Chhattisgarh, with Bihar and other states adding to it.</li>
+<li><strong>Cooking the cocoons:</strong> tasar cocoons are hard. They are boiled to soften the natural gum that holds the thread together.</li>
+<li><strong>Reeling:</strong> thread is drawn from several cocoons at once to make a yarn. Cocoons that cannot be reeled are not wasted. Their fibre is drawn by hand into ghicha.</li>
+<li><strong>Preparing the warp:</strong> the yarn is wound, measured and set on the loom, thread by thread.</li>
+<li><strong>Weaving:</strong> the weaver passes the weft across by hand, keeping the tension even while working with a yarn that is never perfectly even.</li>
+<li><strong>Finishing:</strong> the cloth is checked, then left natural, or dyed, printed or embroidered.</li>
+</ol>
+<p>Because the silkworms live outdoors, their food and the season affect the thread. That is where tussar gets its changing shades.</p>
+<h2>What Does Desi Tussar Silk Look Like?</h2>
+<p>The fabric at the top of this page is shown in its natural tone. Look closely and you can see fine darker lines running through the weave. They come from the yarn itself: wild silk varies in thickness and shade, so no two lengths look exactly alike.</p>
+<p>The sheen is quiet. It shows along the folds, where the light catches the silk, and softens to matt in the shadows.</p>
+<h2>Tussar Silk vs Mulberry Silk</h2>
+<p>Most silk sold around the world is mulberry silk. Tussar is a different fibre, and it should not be judged by the same look.</p>
+<table>
+<thead><tr><th scope="col">Point</th><th scope="col">Tussar silk</th><th scope="col">Mulberry silk</th></tr></thead>
+<tbody>
+<tr><th scope="row">Silkworm</th><td>Lives outdoors on forest trees</td><td>Reared indoors on mulberry leaves</td></tr>
+<tr><th scope="row">Raw colour</th><td>Golden beige</td><td>Mostly white to cream</td></tr>
+<tr><th scope="row">Surface</th><td>Textured, slightly uneven</td><td>Smooth and even</td></tr>
+<tr><th scope="row">Shine</th><td>Soft and muted</td><td>Brighter</td></tr>
+<tr><th scope="row">Dyed colours</th><td>Warm and deep over the golden base</td><td>Clearer and more even</td></tr>
+</tbody>
+</table>
+<p>Choose tussar for texture and an earthy look. Choose mulberry when you want a smooth, glossy finish.</p>
+<h2>Desi Tussar vs Ghicha vs Matka Silk</h2>
+<p>These three silks are often confused. The difference starts with the yarn.</p>
+<table>
+<thead><tr><th scope="col">Silk</th><th scope="col">Yarn</th><th scope="col">Look and feel</th></tr></thead>
+<tbody>
+<tr><th scope="row">Desi tussar</th><td>Reeled from Indian wild tasar cocoons</td><td>Fine texture, natural golden sheen</td></tr>
+<tr><th scope="row"><a href="/bhagalpur-silk/ghicha-silk-fabric">Ghicha</a></th><td>Drawn by hand from tussar cocoons that cannot be reeled</td><td>Thick and thin, nubby, more matt</td></tr>
+<tr><th scope="row">Matka</th><td>Hand spun from mulberry silk waste</td><td>Coarse, rustic, heavier hand</td></tr>
+</tbody>
+</table>
+<h2>Tussar Silk Fabric with Fine Gold Lines</h2>
+<img src="/assets/images/blog/desi-tussar-silk-fabric-gold-stripe.webp" alt="Natural beige desi tussar silk fabric with fine gold lines, softly folded" width="1200" height="1628" loading="lazy" decoding="async">
+<p>This second piece has the same natural ground, crossed by slim gold lines set well apart. They add a little shine without hiding the texture, so the cloth suits festive wear that is not too heavy.</p>
+<h2>What Is Tussar Silk Fabric Used For?</h2>
+<ul>
+<li><strong>Plain desi tussar:</strong> kurtas, jackets, shirts, stoles and sarees.</li>
+<li><strong>Tussar with gold lines:</strong> festive kurtas, blouses, dupattas and occasion wear.</li>
+<li><strong>As a base cloth:</strong> dyeing to shade, block printing or hand painting, all done in house at Fabloom.</li>
+</ul>
+<p>These four finished pieces show how differently the same silk can be used.</p>
+<h3>Tussar Silk with Chikankari Embroidery</h3>
+<img src="/assets/images/blog/tussar-silk-chikankari-embroidered-saree.webp" alt="Golden brown tussar silk fabric with white chikankari embroidery, jaali work and floral borders" width="900" height="1200" loading="lazy" decoding="async">
+<p>White thread stands out clearly against the natural gold-brown of tussar. This piece combines fine floral trails, paisleys and open jaali work with a dense border. The slubbed ground keeps it rich without any shine added. It suits sarees, dupattas and wedding wear. See our <a href="/chikankari">chikankari work</a>.</p>
+<h3>Tussar Silk with a Colourful Embroidered Border</h3>
+<img src="/assets/images/blog/tussar-silk-embroidered-border-dupatta.webp" alt="Natural beige tussar silk with a colourful floral embroidered border and orange piped edge" width="900" height="1125" loading="lazy" decoding="async">
+<p>Here the silk stays in its natural beige, so the darker yarn lines remain visible. Rust, teal, mint and red flowers fill the border, with a single flower on the plain ground and an orange piped edge. The same idea works well for dupattas, stoles and saree borders.</p>
+<h3>Printed Tussar Silk Kurta Set</h3>
+<img src="/assets/images/blog/blue-printed-tussar-silk-kurta-set.webp" alt="Woman wearing a blue printed tussar silk kurta with circle motifs, matching trousers and dupatta" width="711" height="1200" loading="lazy" decoding="async">
+<p>Tussar also takes colour and pattern. This blue kurta carries line-drawn circles in a lighter tone, with silver trim at the cuff, matching trousers and a leaf patterned dupatta. For your own collection, we can <a href="/block-printing">block print</a> or <a href="/digital-printing">digitally print</a> the fabric to your design.</p>
+<h3>Ombre Dyed Tussar Silk Dupatta</h3>
+<img src="/assets/images/blog/blue-green-ombre-tussar-silk-dupatta.webp" alt="Blue and green ombre dyed tussar silk dupatta draped over a cane chair" width="900" height="1112" loading="lazy" decoding="async">
+<p>Deep blue melts into emerald green along the length of this piece. The natural sheen of tussar makes the change of shade look soft, and the fine texture still shows through the dye. Choose it for dupattas, stoles and sarees, and see our <a href="/fabric-dyeing">fabric dyeing</a> service.</p>
+<h2>Can Tussar Silk Be Dyed and Printed?</h2>
+<p>Yes, but remember that you are starting from gold, not white. Earthy shades, deep blues, greens, reds and browns look rich on it. Pale pastels and pure white are harder, because the natural colour shows through. Always approve a dyed swatch before a bulk order.</p>
+<p>For prints, bold motifs and clear outlines usually read better than very fine detail, because the yarn itself has texture.</p>
+<h2>How to Identify Pure Tussar Silk</h2>
+<ol>
+<li><strong>Colour:</strong> undyed tussar is golden beige, not bright white.</li>
+<li><strong>Texture:</strong> the yarn is slightly irregular. A perfectly even surface is a reason to ask questions.</li>
+<li><strong>Burn test:</strong> burn a few loose threads safely. Silk smells like burning hair and leaves a crushable ash. Polyester melts into a hard bead.</li>
+<li><strong>Both sides:</strong> on a plain weave, the texture runs through the cloth. A slub effect that is only printed will look flat on the reverse.</li>
+</ol>
+<p>No home check is complete proof. A burn test, for example, cannot tell tussar from another silk. For a large order, ask for a laboratory fibre test.</p>
+<h2>What Affects the Price of Tussar Silk Fabric?</h2>
+<p>The price per metre depends on the yarn, the weight and width of the cloth, whether it is woven by hand, and any dyeing or printing. When you compare quotes, ask each seller for the fibre content, width and weight. A very low price for &#8220;pure tussar&#8221; often means a blend or an imitation.</p>
+<h2>What to Ask Before You Order Tussar Fabric</h2>
+<ul>
+<li>Is it 100% tussar, or is another yarn used in the warp or weft?</li>
+<li>Is it hand woven or power loom woven?</li>
+<li>What are the width and weight?</li>
+<li>Is the colour natural or dyed, and how much can it vary between lots?</li>
+<li>Can I see a swatch, and will the bulk match it?</li>
+<li>How long will weaving and dyeing take for my quantity?</li>
+</ul>
+<h2>How to Care for Tussar Silk</h2>
+<ul>
+<li><strong>First wash:</strong> dry clean.</li>
+<li><strong>Later washes:</strong> plain fabric can be hand washed in cold water with a mild detergent. Do not wring or bleach it.</li>
+<li><strong>Embroidered or gold-lined pieces:</strong> dry clean only.</li>
+<li><strong>Drying and ironing:</strong> dry in the shade, then iron on a low heat from the reverse side.</li>
+<li><strong>Storage:</strong> fold in a cotton or muslin cloth, away from damp and direct sunlight. Refold along new lines every few months.</li>
+</ul>
+<h2>Buy Desi Tussar Silk Fabric from Bhagalpur</h2>
+<p>We supply <a href="/bhagalpur-silk/tussar-silk-fabric">hand woven desi tussar silk fabric</a> by the metre, natural or dyed to your shade, from 50 metres per colour. Ask for a swatch first, so you can check the colour and feel in your own light.</p>
+<p>You can also see the full <a href="/bhagalpur-silk">Bhagalpur silk collection</a>, or read how a <a href="/blog/handwoven-desi-tussar-silk-saree-zari-work">desi tussar zari saree</a> takes two months on the loom.</p>
+<p><a href="/enquiry"><strong>Ask for a desi tussar swatch and quotation</strong></a></p>
+</section>
+HTML,
+        'faqs' => [
+            ['q' => 'What is desi tussar silk fabric?',
+             'a' => 'It is silk fabric woven from Indian tasar yarn, which comes from a wild silkworm that feeds on forest trees. It has a natural golden-beige colour, a soft sheen and a slightly uneven texture.'],
+            ['q' => 'How old is tussar silk weaving in Bhagalpur?',
+             'a' => 'The tussar silk weaving industry in Bhagalpur is more than a century old. The city is known as the Silk City of India.'],
+            ['q' => 'Does Bhagalpur silk have a GI tag?',
+             'a' => 'Yes. Bhagalpur Silk Fabrics and Sarees is a registered Geographical Indication in India, which links the name to its place of origin.'],
+            ['q' => 'What is the difference between tussar and ghicha silk?',
+             'a' => 'Tussar is reeled from the cocoon as a continuous yarn, so the cloth is finer with a golden sheen. Ghicha is drawn by hand from cocoons that cannot be reeled, so it is thicker, nubby and more matt.'],
+            ['q' => 'How can I tell if tussar silk is pure?',
+             'a' => 'Look for a golden-beige base colour and a slightly irregular yarn. A burn test on loose threads is a stronger check: silk smells like burning hair and leaves a crushable ash, while polyester melts into a hard bead.'],
+            ['q' => 'What is the difference between tussar and mulberry silk?',
+             'a' => 'Tussar comes from silkworms that live outdoors on forest trees. It is golden beige, textured and softly lustrous. Mulberry silk comes from silkworms reared on mulberry leaves and is whiter, smoother and shinier.'],
+            ['q' => 'Are tussar, tasar and kosa silk the same?',
+             'a' => 'They are names for the same family of wild silk. Tasar and tussar are spellings of one word, and kosa is the name commonly used in Chhattisgarh.'],
+            ['q' => 'Can tussar silk be dyed?',
+             'a' => 'Yes. Deep and earthy shades work best, because the natural golden base shows through pale colours. Approve a dyed swatch before a bulk order.'],
+            ['q' => 'Are the darker lines in tussar silk a defect?',
+             'a' => 'Fine lines and small changes in shade are normal. Wild silk yarn varies naturally in thickness and colour, and hand weaving keeps that character visible.'],
+            ['q' => 'What is the minimum order for desi tussar fabric from Fabloom?',
+             'a' => 'The minimum is 50 metres per colour. Ask for a swatch first to check the shade, weight and feel.'],
+        ],
+    ],
+    [
         'slug' => 'handloom-linen-shirt-fabric-guide',
         'title' => 'Handloom Linen Shirt Fabric: How to Choose the Right One',
         'seo_title' => 'Handloom Linen Shirt Fabric: A Buying Guide | Fabloom',
@@ -148,7 +293,7 @@ HTML,
 <p>The hand woven desi Tussar silk saree is one of the oldest and most demanding weaves in the Bhagalpur tradition. Natural Tussar silk with its soft, golden-beige sheen forms the ground, and over it, thread by thread, the weaver builds a pattern in golden zari. Nothing is printed and nothing is stitched on afterwards: every motif you see is woven into the cloth on the handloom.</p>
 <hr>
 <h2>What Makes It Desi Tussar</h2>
-<p>Tussar silk comes from wild silkworms, and its yarn carries a natural, uneven texture that no machine-made silk can imitate. Desi Tussar is the traditional, indigenous form of this silk: slightly slubbed, matt-gold in tone, light to wear and warm to the touch. Hold it to the light and you can see the fine irregular lines of the yarn running through the fabric. That texture is the signature of the real thing.</p>
+<p>Tussar silk comes from wild silkworms, and its yarn carries a natural, uneven texture that no machine-made silk can imitate. Desi Tussar is the traditional, indigenous form of this silk: slightly slubbed, matt-gold in tone, light to wear and warm to the touch. Hold it to the light and you can see the fine irregular lines of the yarn running through the fabric. That texture is the signature of the real thing. Read more in our guide to <a href="/blog/bhagalpur-handwoven-desi-tussar-silk-fabric">Bhagalpur desi tussar silk fabric</a>.</p>
 <hr>
 <h2>Golden Zari, Woven In</h2>
 <img src="/assets/images/blog/handwoven-desi-tussar-silk-zari-saree.webp" alt="Ivory hand woven desi Tussar silk saree with woven golden zari diamond motifs and a stepped zari border" width="900" height="1600" loading="lazy" decoding="async">
@@ -580,7 +725,7 @@ HTML,
 <hr>
 <h2>The Villages Where Dreams Are Woven</h2>
 <p>Step into the small villages around Bhagalpur, and you’ll hear the rhythmic clatter of handlooms in almost every home. Here, weaving is not just an occupation—it’s a way of life. Generations of skilled artisans dedicate their lives to keeping the <strong>handloom tradition alive</strong>, weaving delicate sarees that narrate stories of culture, patience, and devotion.</p>
-<p>Each saree is more than a fabric; it is a symbol of countless hours spent spinning, weaving, and finishing with love. The golden charm of <strong>Tussar silk</strong>, paired with the artisans’ craftsmanship, makes these sarees cherished heirlooms for women across the globe.</p>
+<p>Each saree is more than a fabric; it is a symbol of countless hours spent spinning, weaving, and finishing with love. The golden charm of <strong>Tussar silk</strong>, paired with the artisans’ craftsmanship, makes these sarees cherished heirlooms for women across the globe. For the cloth itself, see <a href="/blog/bhagalpur-handwoven-desi-tussar-silk-fabric">how to identify pure Bhagalpur tussar silk</a>.</p>
 <hr>
 <h2>Fabloom – Reviving Pure Heritage</h2>
 <p>At the heart of this tradition stands <strong>Fabloom</strong>, an initiative that carries forward the rich legacy of Bhagalpur silk with modern elegance. Fabloom believes in preserving the <strong>authenticity of handwoven sarees</strong>, while also experimenting with designs that appeal to today’s generation.</p>
